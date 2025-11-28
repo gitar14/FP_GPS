@@ -1,0 +1,4792 @@
+[
+    {
+        "name": "Bank Sampah Ben Resik\n",
+        "latitude": -7.7799722,
+        "longitude": 110.3531793,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "RT 04/RW 01, Bener, Tegalrejo",
+        "pemimpin": "Subekti",
+        "no_sk": "12/KPTS/BNR/VII/2021",
+        "tanggal_berdiri": "1/3/2021"
+    },
+    {
+        "name": "Bank Sampah Simul 5\n",
+        "latitude": -7.77755555555556,
+        "longitude": 110.354638888889,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": null,
+        "pemimpin": "Tina Saraswati",
+        "no_sk": "16/KPTS/BNR/IX/2021",
+        "tanggal_berdiri": "11/17/2018"
+    },
+    {
+        "name": "Bank Sampah Salingsih\n",
+        "latitude": -7.77452777777778,
+        "longitude": 110.351333333333,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Bener TR IV/77 RT 05 RW 02 Yk 55243",
+        "pemimpin": "M. Edi Isro', S.Ag",
+        "no_sk": "15/KPTS/BNR/IX/2021",
+        "tanggal_berdiri": "11/27/2007"
+    },
+    {
+        "name": "Bank Sampah Pakerti\n",
+        "latitude": -7.77516666666667,
+        "longitude": 110.353138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "BENER RT 11 RW 03 TEGALREJO",
+        "pemimpin": "TITIK WIDISARI",
+        "no_sk": "09/KPTS/BNR/IIV/2022",
+        "tanggal_berdiri": "12/14/2019"
+    },
+    {
+        "name": "Bank Sampah Gardena",
+        "latitude": -7.78044444444444,
+        "longitude": 110.355444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sidomulyo 20/06, Bener, Tegalrejo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Resik Kricak\n",
+        "latitude": -7.77272222222222,
+        "longitude": 110.353361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jatimulyo RT 03 RW 01, Kricak, Tegalrejo",
+        "pemimpin": "Sri Kuntari",
+        "no_sk": "07/KEPTS/XII/Tahun 2021",
+        "tanggal_berdiri": "12/1/2015"
+    },
+    {
+        "name": "Bank Sampah Guyup Rukun 13\n",
+        "latitude": -7.773,
+        "longitude": 110.355694444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jatimulyo RT 06 RW 03, Kricak, Tegalrejo",
+        "pemimpin": "Purwati",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/19/2015"
+    },
+    {
+        "name": "Bank Sampah Mulya Bareng ",
+        "latitude": -7.771935,
+        "longitude": 110.359702,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jatimulyo RT12/RW03 804 kricak Tegalrejo Yogyakarta",
+        "pemimpin": "Daltun Widayati",
+        "no_sk": "09/KEPTS/XII/TAHUN 2021",
+        "tanggal_berdiri": "5/5/2017"
+    },
+    {
+        "name": "Bank Sampah Setia mandiri\n",
+        "latitude": -7.77061111111111,
+        "longitude": 110.353805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Perum BPK no 6, rt 19)04 Jatimulyo Kricak, Tegalrejo",
+        "pemimpin": "Sini Susanti",
+        "no_sk": "10/KEPTS/IV/TAHUN 2021",
+        "tanggal_berdiri": "7/26/2016"
+    },
+    {
+        "name": "Bank Sampah Cinta Kasih\n",
+        "latitude": -7.77588888888889,
+        "longitude": 110.356777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jatimulyo TR 1/701 RT 24 RW 05, Kricak, Tegalrejo",
+        "pemimpin": "Yuliana Sri Wuryanti",
+        "no_sk": "04 / KPTS-KC/III/2020",
+        "tanggal_berdiri": "6/20/2016"
+    },
+    {
+        "name": "Bank Sampah Nusa bangsa\n",
+        "latitude": -7.77675,
+        "longitude": 110.355527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jatimulyo Baru C 9 Rt 26 Rw 06, Kricak, Tegalrejo",
+        "pemimpin": "Arfiani Indrastuti",
+        "no_sk": "-",
+        "tanggal_berdiri": "10/4/2015"
+    },
+    {
+        "name": "Bank Sampah Selaras 08\n",
+        "latitude": -7.77647222222222,
+        "longitude": 110.358305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kricak kidul TR 1/1311 RT 35 RW 08, Kricak, Tegelrejo",
+        "pemimpin": "Apriana Susanti",
+        "no_sk": "14/KEPTS/KC/IV/TAHUN 2022",
+        "tanggal_berdiri": "7/18/2014"
+    },
+    {
+        "name": "Bank Sampah Srikandhi\n",
+        "latitude": -7.77658333333333,
+        "longitude": 110.359472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kricak kidul TR 1/1100 RT 43 RW 09, Kricak, Tegalrejo",
+        "pemimpin": "Puji rahayu",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/24/2014"
+    },
+    {
+        "name": "Bank Sampah Mitayani\n",
+        "latitude": -7.77961111111111,
+        "longitude": 110.360888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bangunrejo RT47 RW10 Kel Kricak Kem. Tegalrejo Jogjakarta 55242",
+        "pemimpin": "Sally Siwarni",
+        "no_sk": "13/KEPTS/KC/IV/TAHUN 2022",
+        "tanggal_berdiri": "1/10/2018"
+    },
+    {
+        "name": "Bank Sampah Handayani\n",
+        "latitude": -7.77986111111111,
+        "longitude": 110.359666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bangunrejo RT 45 RW 10, kricak Tegalrejo, Yogyakarta",
+        "pemimpin": "Kasiana",
+        "no_sk": "15/KEPTS/KC/IV/TAHUN 2022",
+        "tanggal_berdiri": "10/27/2019"
+    },
+    {
+        "name": "Bank Sampah Sehati\n",
+        "latitude": -7.77986111111111,
+        "longitude": 110.359333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bangunrejo TR I/1638 RT 51 RW 11, Kricak, Tegalrejo",
+        "pemimpin": "Isnaini",
+        "no_sk": "03/KEPTS/X/TAHUN 2021",
+        "tanggal_berdiri": "7/27/2018"
+    },
+    {
+        "name": "Bank Sampah Berkah Manunggal\n",
+        "latitude": -7.77941666666667,
+        "longitude": 110.351611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bangunrejo RT 56 RW 13, Kricak, Tegalrejo",
+        "pemimpin": "Sukemi Kusbandini",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/29/2016"
+    },
+    {
+        "name": "Bank Sampah Tompeyan Berseri\n",
+        "latitude": -7.78455555555556,
+        "longitude": 110.354777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tompeyan TR 3/200 RT 03 RW 01",
+        "pemimpin": "Naunuk Hidayati",
+        "no_sk": "04.b/2019 1 Maret 2019",
+        "tanggal_berdiri": "1/12/2022"
+    },
+    {
+        "name": "Bank Sampah Sekarwangi\n",
+        "latitude": -7.78566666666667,
+        "longitude": 110.353416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tompeyan 05/02",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Berlian 03\n",
+        "latitude": -7.78622222222222,
+        "longitude": 110.354555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tompeyan Tr Iii/112 09/03",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Wiro Asri\n",
+        "latitude": -7.78577777777778,
+        "longitude": 110.352111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo RT 12 RW 04",
+        "pemimpin": "Supartinah",
+        "no_sk": "04.b/2019",
+        "tanggal_berdiri": "8/8/2019"
+    },
+    {
+        "name": "Bank Sampah Alamanda\n",
+        "latitude": -7.78627777777778,
+        "longitude": 110.351611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo Tr III/377 16/05",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Mydarling\n",
+        "latitude": -7.78816666666667,
+        "longitude": 110.352527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo Tr III/328A Yogya 20/06",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Dawis Mundu 5\n",
+        "latitude": -7.77980555555556,
+        "longitude": 110.356194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo, Tegalrejo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Padamakan\n",
+        "latitude": -7.79286111111111,
+        "longitude": 110.349166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demakan -/8",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Butuh Oemega\n",
+        "latitude": -7.79180555555556,
+        "longitude": 110.34925,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo RT 30 RW 8",
+        "pemimpin": "Mika Herlina Debora",
+        "no_sk": "04.b/2019",
+        "tanggal_berdiri": "10/26/2013"
+    },
+    {
+        "name": "Bank Sampah Debar Berlian 09\n",
+        "latitude": -7.79041666666667,
+        "longitude": 110.35125,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo RT 34 RW 9",
+        "pemimpin": "Agung Aryanto",
+        "no_sk": "04.b/2019",
+        "tanggal_berdiri": "12/12/2012"
+    },
+    {
+        "name": "Bank Sampah Anggrek\n",
+        "latitude": -7.79025,
+        "longitude": 110.356555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo RT 38 RW 10, Tegalrejo",
+        "pemimpin": "MM Umiyati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Lestari Tegalrejo\n",
+        "latitude": -7.79333333333333,
+        "longitude": 110.354555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sudagaran 40/11, Tegalrejo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Mulya Abadi\n",
+        "latitude": -7.79333333333333,
+        "longitude": 110.354555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalrejo RT 43 RW 12",
+        "pemimpin": "Lilik Mukaromah",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/16/2018"
+    },
+    {
+        "name": "Bank Sampah Darling\n",
+        "latitude": -7.76875,
+        "longitude": 110.362888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karangwaru Lor 01/01, Tegalrejo",
+        "pemimpin": "Wahyu Nur Jayanti",
+        "no_sk": "12/KTSP/KW/XII/2014",
+        "tanggal_berdiri": "1/1/2013"
+    },
+    {
+        "name": "Bank Sampah Srikandi\n",
+        "latitude": -7.77361111111111,
+        "longitude": 110.364388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karangwaru Lor RT 07 RW 03, Tegalrejo",
+        "pemimpin": "Triwulan",
+        "no_sk": "-",
+        "tanggal_berdiri": "03/30/2022"
+    },
+    {
+        "name": "Bank Sampah Lestari Karangwaru\n",
+        "latitude": -7.77019444444444,
+        "longitude": 110.368055555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Petinggen TR II /1289 RT 26 RW 07",
+        "pemimpin": "Wuringah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Codela Makmur\n",
+        "latitude": -7.77272222222222,
+        "longitude": 110.368305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "JL. AM Sangaji RT 30 RW 08, Karangwaru, Tegalrejo",
+        "pemimpin": "Puji Lestari",
+        "no_sk": "-",
+        "tanggal_berdiri": "2017"
+    },
+    {
+        "name": "Bank Sampah Berkah\n",
+        "latitude": -7.77175,
+        "longitude": 110.368083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Petingen RW 09, Karangwaru, Tegalrejo",
+        "pemimpin": "Sularmi",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/1/2013"
+    },
+    {
+        "name": "Bank Sampah Sumber Rejeki\n",
+        "latitude": -7.77958333333333,
+        "longitude": 110.363916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bangirejo RT 11/604 RT 41 RW 11",
+        "pemimpin": "Antonius Yoyok Hartadi",
+        "no_sk": "04 Tahun 2019/ 4 Januari 2019",
+        "tanggal_berdiri": "8/17/2017"
+    },
+    {
+        "name": "Bank Sampah Basuki Migunani\n",
+        "latitude": -7.78441666666667,
+        "longitude": 110.357,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Pingit RT 02 RW 01, Bumijo, Jetis",
+        "pemimpin": "Nita yuliyani",
+        "no_sk": "009/KEP/BMJ/2019",
+        "tanggal_berdiri": "5/15/2019"
+    },
+    {
+        "name": "Bank Sampah Jantra\n",
+        "latitude": -7.78744444444444,
+        "longitude": 110.359,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Tentara Zeni Pelajar RT07 RW 02 Pingit Bumijo Jetis Yogyakarta 55231",
+        "pemimpin": "Sri Widayatun",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/15/2016"
+    },
+    {
+        "name": "Bank Sampah Linuwih\n",
+        "latitude": -7.78177777777778,
+        "longitude": 110.357916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pingit RW 03, Bumijo, Jetis",
+        "pemimpin": "Sri handayani.",
+        "no_sk": "23 Tahun 2022",
+        "tanggal_berdiri": "9/28/2015"
+    },
+    {
+        "name": "Bank Sampah Peleman\n",
+        "latitude": -7.78213888888889,
+        "longitude": 110.359555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Peleman RT 16 RW 04, Bumijo, Jetis",
+        "pemimpin": "Rini suryanti",
+        "no_sk": "021/KEP/BMJ/2019",
+        "tanggal_berdiri": "11/15/2015"
+    },
+    {
+        "name": "Bank Sampah Mulia Artha\n",
+        "latitude": -7.78102777777778,
+        "longitude": 110.359083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jenggotan JT 1 RT 017/005 Bumijo Jetis Yogyakarta DIY",
+        "pemimpin": "Yufita Ibrahim",
+        "no_sk": "04/KEP/BMJ/2015",
+        "tanggal_berdiri": "4/5/2015"
+    },
+    {
+        "name": "Bank Sampah Sorwo\n",
+        "latitude": -7.78219444444444,
+        "longitude": 110.362583333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumijo lor JT 1/1180,RT 22 RW 06, Bumijo, Jetis",
+        "pemimpin": "Erma Mutia",
+        "no_sk": "26 Tahun 2022",
+        "tanggal_berdiri": "6/12/2012"
+    },
+    {
+        "name": "Bank Sampah Makmur Barokhah\n",
+        "latitude": -7.78613888888889,
+        "longitude": 110.362888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumijo Lor RT 27 RW 07, Bumijo. Jetis",
+        "pemimpin": "Sri Purwanti",
+        "no_sk": "No 10 tahun 2022",
+        "tanggal_berdiri": "10/21/2016"
+    },
+    {
+        "name": "Bank Sampah Berseri 34\n",
+        "latitude": -7.78402777777778,
+        "longitude": 110.359305555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Bumijo kulon RT 35 RW 08, Jetis",
+        "pemimpin": "Purwankamtini",
+        "no_sk": "Nomer 16 tahun 2021",
+        "tanggal_berdiri": "12/15/2015"
+    },
+    {
+        "name": "Bank Sampah Lestari Bumijo\n",
+        "latitude": -7.78744444444444,
+        "longitude": 110.356416666667,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Badran RT 42 RW 09, Bumijo, Jetis",
+        "pemimpin": "Ch.Tri Sudarminah",
+        "no_sk": "008/KEP/BMJ/2019",
+        "tanggal_berdiri": "12/12/2012"
+    },
+    {
+        "name": "Bank Sampah Lintas winongo\n",
+        "latitude": -7.78577777777778,
+        "longitude": 110.356277777778,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "RW 11 Badran, Bumijo, Jetis",
+        "pemimpin": "Siti Rojanah",
+        "no_sk": "24 Tahun 2022",
+        "tanggal_berdiri": "6/9/2009"
+    },
+    {
+        "name": "Bank Sampah Jati Sumbering Rejeki\n",
+        "latitude": -7.78558333333333,
+        "longitude": 110.357638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 12 Bumijo, Kelurahan Bumijo, Jetis Yogyakarta",
+        "pemimpin": "Sutarmini",
+        "no_sk": "013/KEP/BMJ/2019",
+        "tanggal_berdiri": "3/7/2014"
+    },
+    {
+        "name": "Bank Sampah Guyup Warga\n",
+        "latitude": -7.78188888888889,
+        "longitude": 110.35825,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pingit JT 1/218 RT 57 RW 13, Bumijo, Jetis, Yogyakarta",
+        "pemimpin": "Ratna sri handayani",
+        "no_sk": "010/KEP/BMJ/2019",
+        "tanggal_berdiri": "9/7/2014"
+    },
+    {
+        "name": "Bank Sampah Sidodadi\n",
+        "latitude": -7.78019444444444,
+        "longitude": 110.361694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Kranggan 96 RT 3 RW 01, Cokrodiningratan, Jetis",
+        "pemimpin": "Siti Hermani",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/17/2019"
+    },
+    {
+        "name": "Bank Sampah Mawar\n",
+        "latitude": -7.78141666666667,
+        "longitude": 110.362944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pakuningratan JT 2 RT 09 RW 02, Cokrodiningratan, Jetis",
+        "pemimpin": "Anastasia",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/15/2018"
+    },
+    {
+        "name": "Bank Sampah Dadi Mulya\n",
+        "latitude": -7.78052777777778,
+        "longitude": 110.366194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 12 RW 03, Cokrodiningratan, Jetis",
+        "pemimpin": "Fitriyani",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/11/2019"
+    },
+    {
+        "name": "Bank Sampah Kantong Rejeki\n",
+        "latitude": -7.77872222222222,
+        "longitude": 110.365472222222,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Cokrodiningratan JT II/206 RT 14 RW 04 Kelurahan Cokrodiningratan, Jetis",
+        "pemimpin": "Sri Sulastri, S.Pd.",
+        "no_sk": "27/kep/ IX/ 2017",
+        "tanggal_berdiri": "2/23/2014"
+    },
+    {
+        "name": "Bank Sampah Tentrem 5\n",
+        "latitude": -7.78052777777778,
+        "longitude": 110.366194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jetisharjo JT2/296 RT 21 RW 05, Cokrodiningratan, Jetis",
+        "pemimpin": "Wiwik Purwaningsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/17/2019"
+    },
+    {
+        "name": "Bank Sampah Sejahtera\n",
+        "latitude": -7.77630555555556,
+        "longitude": 110.369027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jetisharjo JT 2 /367 RT 26 RW 06, Cokrodiningratan, Jetis",
+        "pemimpin": "Eko Japuro",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/2/2022"
+    },
+    {
+        "name": "Bank Sampah Lawuh Jitu\n",
+        "latitude": -7.77841666666667,
+        "longitude": 110.370388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jetisharjo JT 2/541, Cokrodiningratan, Jetis",
+        "pemimpin": "Dewi Antriani",
+        "no_sk": "004/2016",
+        "tanggal_berdiri": "12/22/2016"
+    },
+    {
+        "name": "Bank Sampah Ngesti Mulya\n",
+        "latitude": -7.77947222222222,
+        "longitude": 110.368888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 08 Cokrodiningratan, Jetis",
+        "pemimpin": "Puji Astuti",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/2/2016"
+    },
+    {
+        "name": "Bank Sampah Cokro Asri\n",
+        "latitude": -7.77997222222222,
+        "longitude": 110.368944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Cokrokusuman Baru Kantor RW 09, Cokrodiningratan, Jetis",
+        "pemimpin": "Rafika Nilasari",
+        "no_sk": "15/KEP/XI/2018",
+        "tanggal_berdiri": "11/1/2018"
+    },
+    {
+        "name": "Bank Sampah Bumi Lestari\n",
+        "latitude": -7.78283333333333,
+        "longitude": 110.368805555556,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Gondolayu Lor RW 10, Cokrodiningratan, Jetis, Yogyakarta",
+        "pemimpin": "Koespilah",
+        "no_sk": "100/623/ckd.1x/2015",
+        "tanggal_berdiri": "3/14/2010"
+    },
+    {
+        "name": "Bank Sampah Bawono Langgeng\n",
+        "latitude": -7.78075,
+        "longitude": 110.37275,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gondolayu Wetan RW 11, Cokrodiningratan, Jetis",
+        "pemimpin": "Evi Pujiastuti",
+        "no_sk": "-",
+        "tanggal_berdiri": "11/3/2012"
+    },
+    {
+        "name": "Bank Sampah Sejahtera\n",
+        "latitude": -7.78686111111111,
+        "longitude": 110.365027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gowongan JT 3/424 RT 23 RW 05, Gowongan, Jetis",
+        "pemimpin": "Murni Astuti",
+        "no_sk": "33/KEP/2022",
+        "tanggal_berdiri": "2014"
+    },
+    {
+        "name": "Bank Sampah Ngudi Berkah\n",
+        "latitude": -7.78533333333333,
+        "longitude": 110.36525,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gowongan JT 3/ 444 RT 25 RW 06, Jetis",
+        "pemimpin": "Dina Puspitasari",
+        "no_sk": "34/KEP/2022",
+        "tanggal_berdiri": "19/09/2018"
+    },
+    {
+        "name": "Bank Sampah Rindi Mulya\n",
+        "latitude": -7.78430555555556,
+        "longitude": 110.37025,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Jogoyudan Jt 3/522 RT/RW 31/07, Gowongan, Jetis",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bunga Lestari Gowongan\n",
+        "latitude": -7.78683333333333,
+        "longitude": 110.367944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jogoyudan JT III/847 RT 44 RW 11, Gowongan, Jetis",
+        "pemimpin": "Angela Merici Darti Widiyanti",
+        "no_sk": "-",
+        "tanggal_berdiri": "2010"
+    },
+    {
+        "name": "Bank Sampah Bangkit Sejahtera\n",
+        "latitude": -7.78833333333333,
+        "longitude": 110.368111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jogoyudan Rusunawa Blok D RT 48 RW 12, Gowongan, Jetis",
+        "pemimpin": "Jemiyah",
+        "no_sk": "36/KEP/2022",
+        "tanggal_berdiri": "15 Juli 2016"
+    },
+    {
+        "name": "Bank Sampah Saerah\n",
+        "latitude": -7.7803252,
+        "longitude": 110.3893705,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demangan GK 1/291, Gondokusuman",
+        "pemimpin": "Rio Andriana",
+        "no_sk": "12/KEP/DMG/IV/2021",
+        "tanggal_berdiri": "7/6/2017"
+    },
+    {
+        "name": "Bank Sampah Gotong Royong\n",
+        "latitude": -7.781808,
+        "longitude": 110.3894204,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Pringgodani RT 03 RW 01, Demangan, Gondokusuman",
+        "pemimpin": "Lukitorani",
+        "no_sk": "02/KPTS/DEM/2017",
+        "tanggal_berdiri": "5/5/2016"
+    },
+    {
+        "name": "Bank Sampah Guyup Rukun Demangan\n",
+        "latitude": -7.7824055,
+        "longitude": 110.3902808,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demangan GK 1/208 RT 05/RW 02, Gondokusuman, Yogyakarta 55221",
+        "pemimpin": "Wahyuni",
+        "no_sk": "12/KEP/DMG/IV/2021",
+        "tanggal_berdiri": "5/8/2015"
+    },
+    {
+        "name": "Bank Sampah Bumi Hijau\n",
+        "latitude": -7.7821525,
+        "longitude": 110.389154,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demangan GK I/ 151 RT 07/RW 03. Demangan, Gondokusuman, Yogyakarta 55221",
+        "pemimpin": "Ira Prihastini",
+        "no_sk": "12/KEP/DMG/2021",
+        "tanggal_berdiri": "4/3/2015"
+    },
+    {
+        "name": "Bank Sampah Delima Merah\n",
+        "latitude": -7.784252,
+        "longitude": 110.388514,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demangan GK 1/110, Gondokusuman",
+        "pemimpin": "Slamet Haryono",
+        "no_sk": "12/KEP/DMG/1V/2021",
+        "tanggal_berdiri": "6/15/2014"
+    },
+    {
+        "name": "Bank Sampah Srikandi Mandiri\n",
+        "latitude": -7.7861504,
+        "longitude": 110.3880576,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Demangan Kidul. GK 1 No.4 RW. 05 Demangan, Gondokusuman",
+        "pemimpin": "Sulistyawati",
+        "no_sk": "02/KPTS/DEM/2017",
+        "tanggal_berdiri": "9/15/2011"
+    },
+    {
+        "name": "Bank Sampah Pandan Wangi\n",
+        "latitude": -7.7849654,
+        "longitude": 110.3898797,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sapen GK 1/564 RT 18 RW 06 Demangan, Gondokusuman",
+        "pemimpin": "Dra. Isna Rufaida",
+        "no_sk": "02 / KPTS/ DEM/2017",
+        "tanggal_berdiri": "11/15/2013"
+    },
+    {
+        "name": "Bank Sampah Kaleng Duit\n",
+        "latitude": -7.786459,
+        "longitude": 110.391827,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sapen GK 1/524, Demangan, Gondokusuman",
+        "pemimpin": "Umi Rustomo",
+        "no_sk": "02/KPTS/DEM/2017",
+        "tanggal_berdiri": "3/17/2014"
+    },
+    {
+        "name": "Bank Sampah Mekar Lestari 1\n",
+        "latitude": -7.7882708,
+        "longitude": 110.3926294,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 28 RW 8 Balai RW 8 Sapen, Demangan, Gondokusuman",
+        "pemimpin": "Sri Hartatik Sag",
+        "no_sk": "02/KPTS/DEM/2017",
+        "tanggal_berdiri": "10/12/2012"
+    },
+    {
+        "name": "Bank Sampah Mekar Lestari 2\n",
+        "latitude": -7.7882708,
+        "longitude": 110.3926294,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sapen GK 1/467.Rt.26 RW.08, Demangan, Gondokusuman",
+        "pemimpin": "Suharti",
+        "no_sk": "02/. KTPS/DEM/2017",
+        "tanggal_berdiri": "2/15/2015"
+    },
+    {
+        "name": "Bank Sampah Sekar Melati\n",
+        "latitude": -7.787855,
+        "longitude": 110.389693,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "JL Bimo Khunting 13A RT 31 RW 09, Demangan, Gondokusuman",
+        "pemimpin": "Lestari Ningsih",
+        "no_sk": "12/KEP/DMG/IV/2021",
+        "tanggal_berdiri": "4/14/2014"
+    },
+    {
+        "name": "Bank Sampah Asri\n",
+        "latitude": -7.7887539,
+        "longitude": 110.3869,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 10 Jalan Munggur, Demangan, Gondokusuman, Yogyakarta",
+        "pemimpin": "Tuti nurhayari",
+        "no_sk": "12 KEP/DMG/ 2021- 27 April 2021",
+        "tanggal_berdiri": "6/14/2017"
+    },
+    {
+        "name": "Bank Sampah Mutiara\n",
+        "latitude": -7.7889527,
+        "longitude": 110.3827909,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln Mutiara Selatan No.8.RT 39/RW XI Demangan, Gondokusuman, Yogyakarta",
+        "pemimpin": "Heri susiati",
+        "no_sk": "12/KEP/DMG/IV/2021",
+        "tanggal_berdiri": "6/7/2014"
+    },
+    {
+        "name": "Bank Sampah Tanjung Asri Demangan\n",
+        "latitude": -7.7866182,
+        "longitude": 110.3857117,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl.Langensari 24B RT 43 RW 12, Demangan, Gondokusuman",
+        "pemimpin": "Linkasari",
+        "no_sk": "12/KEP/DMG/IV/2021",
+        "tanggal_berdiri": "10/31/2013"
+    },
+    {
+        "name": "Bank Sampah Anugerah 1\n",
+        "latitude": -7.785907,
+        "longitude": 110.381714,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor RT 2 RW 1, Klitren, Gondokusuman",
+        "pemimpin": "Winarti",
+        "no_sk": "14/KEP/2016",
+        "tanggal_berdiri": "1/15/2022"
+    },
+    {
+        "name": "Bank Sampah Anugerah 2\n",
+        "latitude": -7.788744,
+        "longitude": 110.379702,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor GK3/173 RT 05 RW 02, Klitren, Gondokusuman",
+        "pemimpin": "Erni Agus Wandari",
+        "no_sk": "11/KEP/2016",
+        "tanggal_berdiri": "10/20/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 3\n",
+        "latitude": -7.785682,
+        "longitude": 110.381347,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor GK 3/224 RT 11/RW 03, Klitren, Gondokusuman",
+        "pemimpin": "Bibit Sri Lestari",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/23/2016"
+    },
+    {
+        "name": "Bank Sampah Anugerah 4\n",
+        "latitude": -7.7855367,
+        "longitude": 110.3806473,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor GK 3/378 RT 17/RW 4, Klitren, Gondokusuman",
+        "pemimpin": "Sri Widiasih",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/30/2017"
+    },
+    {
+        "name": "Bank Sampah Anugerah 5\n",
+        "latitude": -7.784606,
+        "longitude": 110.380593,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor GK 3/442 RW 05, Klitren, Gondokusuman",
+        "pemimpin": "Supartinah",
+        "no_sk": "09/KEP/2016",
+        "tanggal_berdiri": "9/20/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 6\n",
+        "latitude": -7.784027,
+        "longitude": 110.382332,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Klitren Lor GK3/555 RT 25 /RW 06, Klitren, Gondokusuman",
+        "pemimpin": "Wahyuningsih",
+        "no_sk": "05 /KEP/2016",
+        "tanggal_berdiri": "4/15/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 7\n",
+        "latitude": -7.786303,
+        "longitude": 110.380805,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Iromejan GK 3/682 RT 29 RW 07, Klitren, Gondokusuman",
+        "pemimpin": "Enggal Gita lestari",
+        "no_sk": "04/KEP/2016",
+        "tanggal_berdiri": "3/23/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 8\n",
+        "latitude": -7.780288,
+        "longitude": 110.383851,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Iromejan, GK 3/757 RT 33 RW 08, Klitren, Gondokusuman, Yogyakarta 55222",
+        "pemimpin": "Ning Nurani., S. Psi",
+        "no_sk": "05 Tahun 2019",
+        "tanggal_berdiri": "6/15/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 9\n",
+        "latitude": -7.78067,
+        "longitude": 110.3838,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Iromerjan Balai RK, RT 36/RW 09, Klitren, Gondokusuman",
+        "pemimpin": "Sudaryanti",
+        "no_sk": "12/KEP/2016",
+        "tanggal_berdiri": "1/1/2016"
+    },
+    {
+        "name": "Bank Sampah Anugerah 10\n",
+        "latitude": -7.781213,
+        "longitude": 110.382885,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Iromejan No. 3, RT 39 RW 10, Klitren, Gondokusuman, Yogyakarta",
+        "pemimpin": "Indah Laksita Nuryuniarti",
+        "no_sk": "16/KEP/2016",
+        "tanggal_berdiri": "1/8/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 11\n",
+        "latitude": -7.782661,
+        "longitude": 110.38589,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kepuh GK 3 / 829 RT 41 RW 11, Klitren, Gondokusuman",
+        "pemimpin": "Weni Wahyuningtyas",
+        "no_sk": "02/KEP/2016",
+        "tanggal_berdiri": "9/7/2016"
+    },
+    {
+        "name": "Bank Sampah Anugerah 12\n",
+        "latitude": -7.781838,
+        "longitude": 110.385585,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kepuh GK 3 / 829 RT 41 RW 11, Klitren, Gondokusuman",
+        "pemimpin": "Noor Irdayanti",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "9/20/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 13\n",
+        "latitude": -7.781101,
+        "longitude": 110.387,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kepuh GK/980A RT 50/ RW 13 Klitren",
+        "pemimpin": "Bekti Kristarti",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/28/2014"
+    },
+    {
+        "name": "Bank Sampah Anugerah 14\n",
+        "latitude": -7.784736,
+        "longitude": 110.386652,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Balapan Kesatrian RW 14, Klitren, Gondokusuman",
+        "pemimpin": "Ermin Rukmiyati",
+        "no_sk": "21 Tahun 2021",
+        "tanggal_berdiri": "11/4/2015"
+    },
+    {
+        "name": "Bank Sampah Anugerah 15\n",
+        "latitude": -7.785178,
+        "longitude": 110.385376,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Cipto Wiloho 18 RT 58 RW 15, Klitren, Gondokusuman",
+        "pemimpin": "Sugimah",
+        "no_sk": "13/KEP/2016",
+        "tanggal_berdiri": "1/23/2016"
+    },
+    {
+        "name": "Bank Sampah Anugerah 16\n",
+        "latitude": -7.783846,
+        "longitude": 110.382752,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Balapan no 24 RT 61 RW 16, Klitren, Gondokusuman",
+        "pemimpin": "Dyah Riniati",
+        "no_sk": "17/KEP/2016",
+        "tanggal_berdiri": "11/26/2016"
+    },
+    {
+        "name": "Bank Sampah Code Mandiri\n",
+        "latitude": -7.7830845,
+        "longitude": 110.3711477,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Code Utara RT 01 RW 01 Kotabaru, Gondokusuman",
+        "pemimpin": "Drs Darsam",
+        "no_sk": "10/KEP/KTB/III/20219",
+        "tanggal_berdiri": "11/9/2015"
+    },
+    {
+        "name": "Bank Sampah Sidomulyo\n",
+        "latitude": -7.78572,
+        "longitude": 110.3778894,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 07 RW 02 Kotabaru, Gondokusuman",
+        "pemimpin": "Surtinah",
+        "no_sk": "11/KEP/KT13/III/2021",
+        "tanggal_berdiri": "6/12/2014"
+    },
+    {
+        "name": "Bank Sampah Makmur\n",
+        "latitude": -7.787236,
+        "longitude": 110.376257,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 3 Kotabaru, Gondokusuman",
+        "pemimpin": "Tri Mulyati",
+        "no_sk": "10/KEP/KTB/III/2021",
+        "tanggal_berdiri": "2/2/2014"
+    },
+    {
+        "name": "Bank Sampah Akasia\n",
+        "latitude": -7.787683018,
+        "longitude": 110.3690454,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Ahmad Jazuli RT 21 RW 04, Kotabaru, Gondokusuman",
+        "pemimpin": "Budi Ratnawati",
+        "no_sk": "13/KEP/KTB/III/2021",
+        "tanggal_berdiri": "5/10/2022"
+    },
+    {
+        "name": "Bank Sampah Berkah\n",
+        "latitude": -7.787129205,
+        "longitude": 110.3760965,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jalan Atmosukarto 9 RT 13 RW 03, Kotabaru, Gondokusuman",
+        "pemimpin": "Iswarin",
+        "no_sk": "10/KEP/KTB/XI/2021",
+        "tanggal_berdiri": "4/6/2021"
+    },
+    {
+        "name": "Bank Sampah Piranti\n",
+        "latitude": -7.789329,
+        "longitude": 110.37017,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Krasak 16 RT.16 / RW 05, Kotabaru, Gondokusuman",
+        "pemimpin": "Indiyah Widarwanti",
+        "no_sk": "14/KEP/KTB/III/2021",
+        "tanggal_berdiri": "10/24/2014"
+    },
+    {
+        "name": "Bank Sampah Berseri\n",
+        "latitude": -7.777052,
+        "longitude": 110.375694,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Terban V No.263 RT 10 RW 02, Gondokusuman",
+        "pemimpin": "Afry Kunjasson",
+        "no_sk": "04B/KTTS/TB/II/2021",
+        "tanggal_berdiri": "1/1/2020"
+    },
+    {
+        "name": "Bank Sampah Sri Rejeki Terban\n",
+        "latitude": -7.777,
+        "longitude": 110.3728,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Terban V/418 RT 13 RW 03, Gondokusuman",
+        "pemimpin": "Kuswara",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/21/2011"
+    },
+    {
+        "name": "Bank Sampah Manshurina\n",
+        "latitude": -7.79530555555556,
+        "longitude": 110.351527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln Nuri WB I/26, RT 04 RW 01, Pakuncen, Wirobrajan",
+        "pemimpin": "Suwartin",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/1/2013"
+    },
+    {
+        "name": "Bank Sampah Mulyo Asri\n",
+        "latitude": -7.79508333333333,
+        "longitude": 110.352138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln Tegamulyo 1 RT 08 RW 02, Pakuncen, Wirobrajan",
+        "pemimpin": "Wasiban",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/5/2014"
+    },
+    {
+        "name": "Bank Sampah Ngadimulyo Mandiri\n",
+        "latitude": -7.79586111111111,
+        "longitude": 110.355166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngadimulyo RT 14 RW 03 Pakuncen, Wirobrajan, Yogyakarta",
+        "pemimpin": "Hanggara Ratri",
+        "no_sk": "-",
+        "tanggal_berdiri": "5/20/2020"
+    },
+    {
+        "name": "Bank Sampah Mawar (Manunggaling Warga)\n",
+        "latitude": -7.79811111111111,
+        "longitude": 110.35025,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kuncen WB 1 RT 38 RW 08, Pakuncen, Wirobrajan",
+        "pemimpin": "Eko Utami",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/22/2018"
+    },
+    {
+        "name": "Bank Sampah Migunani Pakuncen\n",
+        "latitude": -7.79977777777778,
+        "longitude": 110.354194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gampingan 1/713, Pakuncen, Wirobrajan",
+        "pemimpin": "Tri Susanto",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/15/2015"
+    },
+    {
+        "name": "Bank Sampah Mugi Resik\n",
+        "latitude": -7.80083333333333,
+        "longitude": 110.353055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Singosaren Lor WB 1 / 1007, RT 52 RW 12, Pakuncen, Wirobrajan, Yogyakarta",
+        "pemimpin": "Rahayu Feriyanti",
+        "no_sk": "07/KPTS/PKC/III/Tahun 2022",
+        "tanggal_berdiri": "6/15/2015"
+    },
+    {
+        "name": "Bank Sampah Berkah Sampah\n",
+        "latitude": -7.79177777777778,
+        "longitude": 110.368027777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Ledok Macanan RW 2, Suryatmajan, Danurejan",
+        "pemimpin": "Anastasia Ani Sri Purwani",
+        "no_sk": "08/KPTS/SY/VI/2021",
+        "tanggal_berdiri": "1/8/2012"
+    },
+    {
+        "name": "Bank Sampah Tunas Mekar\n",
+        "latitude": -7.79216666666667,
+        "longitude": 110.367638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gemblakan Atas. 1/326 Rt 08 RW 03, Danurejan, Suryatmajan",
+        "pemimpin": "Rina Supadmi",
+        "no_sk": "08/KEP/SY/VIII/2018",
+        "tanggal_berdiri": "2/19/2008"
+    },
+    {
+        "name": "Bank Sampah Gema Berseri\n",
+        "latitude": -7.7927565,
+        "longitude": 110.3680492,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Gemblakan atas Dn 1/350 RT 11 RW 04, Kel Suryatmajan, Danurejan",
+        "pemimpin": "Sri Martini",
+        "no_sk": "04.b/KPTS/SY/IX/2013",
+        "tanggal_berdiri": "10/1/2011"
+    },
+    {
+        "name": "Bank Sampah Kusuma Jaya\n",
+        "latitude": -7.79377777777778,
+        "longitude": 110.366638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Rw 05 Sosrokusuman RT 13 RW 05, Suryatmajan, Danurejan",
+        "pemimpin": "Syamsudjiwati",
+        "no_sk": "10/SKPT/SY/VI/2021",
+        "tanggal_berdiri": "6/1/2019"
+    },
+    {
+        "name": "Bank Sampah Mekar Jaya\n",
+        "latitude": -7.794045,
+        "longitude": 110.3673504,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sosrokusuman Dn 1/150 RT 16 RW 06, Suryatmajan, Danurejan",
+        "pemimpin": "Irawati",
+        "no_sk": "12/KPTS/SY/VI/2021",
+        "tanggal_berdiri": "7/4/2019"
+    },
+    {
+        "name": "Bank Sampah Gempita\n",
+        "latitude": -7.79341666666667,
+        "longitude": 110.368388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "JL.Mataran Gemblakan Bawah  1/394 RT 19 RW 07, Suryatmajan, Danurejan",
+        "pemimpin": "Lucia Okyta Rostiani Boru Purba",
+        "no_sk": "15/KPTS/SY/XI/2020",
+        "tanggal_berdiri": "11/1/2020"
+    },
+    {
+        "name": "Bank Sampah Rapi bank\n",
+        "latitude": -7.79405555555556,
+        "longitude": 110.367361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gemblakan Bawah 1/522 RT 26 RW 09, Suryatmajan, Danurejan",
+        "pemimpin": "Fenny Kurniawaty",
+        "no_sk": "11/KTPS/SY/VI/2021",
+        "tanggal_berdiri": "3/29/2012"
+    },
+    {
+        "name": "Bank Sampah Surya Mulia\n",
+        "latitude": -7.79630555555556,
+        "longitude": 110.36875,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kampung Suryatmajan RW 10 dan RW 11, Danurejan",
+        "pemimpin": "Laily Ismaliana Valin",
+        "no_sk": "09/KPTS/SY/VI/2021",
+        "tanggal_berdiri": "4/17/2017"
+    },
+    {
+        "name": "Bank Sampah Resik Migunani\n",
+        "latitude": -7.79477777777778,
+        "longitude": 110.369861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Cokrodirjan RT 39 RW 13, Suryatmajan, Danurejan",
+        "pemimpin": "Poniyati",
+        "no_sk": "14/KPTS/SY/XII/2018",
+        "tanggal_berdiri": "6/16/2013"
+    },
+    {
+        "name": "Bank Sampah Mabel Cokro\n",
+        "latitude": -7.7955273737081,
+        "longitude": 110.369829495463,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 15 Cokrodirjan, Suryatmajan, Danurejan",
+        "pemimpin": "Syamsudjiwati",
+        "no_sk": "10/SKPT/SY/VI/2021",
+        "tanggal_berdiri": "6/1/2019"
+    },
+    {
+        "name": "Bank Sampah Laras hati\n",
+        "latitude": -7.79061111111111,
+        "longitude": 110.368805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ledok Tukangan DN 2/225 RT 03 RW 01, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Sri Sulastri",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "2/3/2016"
+    },
+    {
+        "name": "Bank Sampah Tunas Bakti\n",
+        "latitude": -7.79172222222222,
+        "longitude": 110.370111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ledok Tukangan DN 2/165 RT 06 RW 02, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Endang",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "12/31/2015"
+    },
+    {
+        "name": "Bank Sampah Ngaglik Asri\n",
+        "latitude": -7.79355555555556,
+        "longitude": 110.369361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 11 RW 03, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Sr Widarsih",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "12/31/2015"
+    },
+    {
+        "name": "Bank Sampah Berkah\n",
+        "latitude": -7.79666666666667,
+        "longitude": 110.37325,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tukangan 28/06, Tegalpanggung, Danurejan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Jupendarto\n",
+        "latitude": -7.79622222222222,
+        "longitude": 110.370527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegalpanggung DN 2/897 RT 55 RW 13, Danurejan",
+        "pemimpin": "Ida",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "11/2/2015"
+    },
+    {
+        "name": "Bank Sampah Mekar Maju \n",
+        "latitude": -7.79680555555556,
+        "longitude": 110.371611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Juminahan DN 2/1029 RT 57 RW 14, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Hendro Waluyo",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "3/1/2014"
+    },
+    {
+        "name": "Bank Sampah Alam Lestari \n",
+        "latitude": -7.79486111111111,
+        "longitude": 110.371944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Juminahan Dn 2/1112 RT 061 RW 015, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Nurmah",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "2/13/2019"
+    },
+    {
+        "name": "Bank Sampah Ngudi Rejeki 14\n",
+        "latitude": -7.79575,
+        "longitude": 110.372,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Juminahan DN 2/1165 RT 65 RW 14, Tegalpanggung, Danurejan, Yogyakarta",
+        "pemimpin": "Mariana",
+        "no_sk": "09/KEP/TP/2015",
+        "tanggal_berdiri": "1/1/2016"
+    },
+    {
+        "name": "Bank Sampah Lestari\n",
+        "latitude": -7.79091666666667,
+        "longitude": 110.374527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegal Lempuyangan RT 01/RW 01, Bausasran, Danurejan",
+        "pemimpin": "Suratmi",
+        "no_sk": "413/56/BSN",
+        "tanggal_berdiri": "9/4/2015"
+    },
+    {
+        "name": "Bank Sampah Resky Berseri\n",
+        "latitude": -7.79233333333333,
+        "longitude": 110.374944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Lempuyangan RW 03, Bausasran, Danurejan",
+        "pemimpin": "Supeni",
+        "no_sk": "701/032a",
+        "tanggal_berdiri": "3/13/2016"
+    },
+    {
+        "name": "Bank Sampah Mandiri Sejahtera\n",
+        "latitude": -7.79327777777778,
+        "longitude": 110.37625,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Lempuyangan, RT 14/ RW 04, Bausasran, Danurejan",
+        "pemimpin": "Sarmini",
+        "no_sk": "14.d/KPTS/K.BS/VII/2021",
+        "tanggal_berdiri": "6/23/2019"
+    },
+    {
+        "name": "Bank Sampah Guyub Rukun Bausasran\n",
+        "latitude": -7.79322222222222,
+        "longitude": 110.374861111111,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Komplek Masjid Lempuyangan RT 17 RW 05, Bausasran, Danurejan",
+        "pemimpin": "Khotijatun Fatimah",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/8/2014"
+    },
+    {
+        "name": "Bank Sampah Macanan Asri\n",
+        "latitude": -7.79441666666667,
+        "longitude": 110.375944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Macanan RT 23 RW 06, Bausasran, Danurejan",
+        "pemimpin": "Nuraniyati",
+        "no_sk": "413/51/BSN",
+        "tanggal_berdiri": "6/13/2013"
+    },
+    {
+        "name": "Bank Sampah Laron\n",
+        "latitude": -7.79322222222222,
+        "longitude": 110.377111111111,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Ronodigdayan dn3/500 RT 27 RW 08, Bausasran, Danurejan",
+        "pemimpin": "Tutik Rahayu",
+        "no_sk": "413/50/BSN",
+        "tanggal_berdiri": "6/16/2013"
+    },
+    {
+        "name": "Bank Sampah Amanah\n",
+        "latitude": -7.79466666666667,
+        "longitude": 110.374444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 9, Bausasran, Danurejan",
+        "pemimpin": "Kusrini",
+        "no_sk": "413/49/BSN",
+        "tanggal_berdiri": "1/8/2012"
+    },
+    {
+        "name": "Bank Sampah Kupu\n",
+        "latitude": -7.796,
+        "longitude": 110.376055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bausasran DN.3/898, Danurejan",
+        "pemimpin": "Santi Apriani",
+        "no_sk": "14.d/Kpts/K.BS/VII/2021",
+        "tanggal_berdiri": "2/8/2017"
+    },
+    {
+        "name": "Bank Sampah Limbah Kencono\n",
+        "latitude": -7.79488888888889,
+        "longitude": 110.374,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 41/RW 11, Bausasran, Danurejan",
+        "pemimpin": "Wagiono",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/11/2018"
+    },
+    {
+        "name": "Bank Sampah Barokah Bausasran\n",
+        "latitude": -7.79536111111111,
+        "longitude": 110.375916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bausasran DN 3 / 933 46/12, Danurejan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Sewu Asri\n",
+        "latitude": -7.78816666666667,
+        "longitude": 110.364916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sitisewu RT 04 RW 01, Sosromenduran, Gedongtengen YOGYAKARTA",
+        "pemimpin": "Endang Suhartatik",
+        "no_sk": "006/KPTS/TAHUN 2021",
+        "tanggal_berdiri": "1/1/2014"
+    },
+    {
+        "name": "Bank Sampah Arta Sekawan Asri\n",
+        "latitude": -7.79080555555556,
+        "longitude": 110.365416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sosrowijayan Wetan gt l/85 RT 07 RW 02 Sosromenduran, Gedongtengen",
+        "pemimpin": "Supriyanto",
+        "no_sk": "026/KPTS/th 2019",
+        "tanggal_berdiri": "8/24/2016"
+    },
+    {
+        "name": "Bank Sampah Barokah Asri\n",
+        "latitude": -7.79291666666667,
+        "longitude": 110.361666666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl.Gandekan Lor 20 RT 18, RW 04, Sosromenduran, Gedongtengen, Yogyakarta",
+        "pemimpin": "Aswindari",
+        "no_sk": "800/ 074/ KPTS/ TAHUN 2019",
+        "tanggal_berdiri": "11/30/2017"
+    },
+    {
+        "name": "Bank Sampah Panca asri\n",
+        "latitude": -7.79325,
+        "longitude": 110.363861111111,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl. Dagen 34, Sosromenduran, Gedongtengen, Yogyakarta",
+        "pemimpin": "Siti / Zulfaidah",
+        "no_sk": "01 / KPTS / 2016",
+        "tanggal_berdiri": "3/17/2016"
+    },
+    {
+        "name": "Bank Sampah Srikandi Asri\n",
+        "latitude": -7.7924722,
+        "longitude": 110.3620278,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Sosrodipuran gt1 / 480 RW 6, Sosromenduran, Gedongtengen",
+        "pemimpin": "Retno Widayati",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/31/2018"
+    },
+    {
+        "name": "Bank Sampah Paras Asri\n",
+        "latitude": -7.79433333333333,
+        "longitude": 110.365194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pajeksan RW 08, Sosromenduran, Gedongtengen",
+        "pemimpin": "Siti Cholifah",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/10/2018"
+    },
+    {
+        "name": "Bank Sampah Katon Asri\n",
+        "latitude": -7.79547222222222,
+        "longitude": 110.362166666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jogonegaran RW 13 Sosromenduran Gedongtengen",
+        "pemimpin": "Endah Septiningsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/28/2017"
+    },
+    {
+        "name": "Bank Sampah Bersinar\n",
+        "latitude": -7.78947222222222,
+        "longitude": 110.357638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jlagran RW 02, Pringgokusuman, Gedongtengen",
+        "pemimpin": "Sri Lestari",
+        "no_sk": "-",
+        "tanggal_berdiri": "11/23/2014"
+    },
+    {
+        "name": "Bank Sampah Berhati Mekar\n",
+        "latitude": -7.79044444444444,
+        "longitude": 110.359694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pringgokusuman RW 6 Gedongtengen",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Gema Suling\n",
+        "latitude": -7.79302777777778,
+        "longitude": 110.359305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kemasan Kidul RT 57 RW 16 Pringgokusuman Gedongtengen",
+        "pemimpin": "Sriarumi",
+        "no_sk": "017/KTPST/2020/7 DESEMBER 2020",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Desa Batu Emas\n",
+        "latitude": -7.79380555555556,
+        "longitude": 110.356527777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Notoyudan RW 22 Pringgokusuman Gedongtengen",
+        "pemimpin": "Purnama",
+        "no_sk": "019/KPTS/TAHUN 2020",
+        "tanggal_berdiri": "8/25/2014"
+    },
+    {
+        "name": "Bank Sampah Mandiri Mulya\n",
+        "latitude": -7.79441666666667,
+        "longitude": 110.36,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Sutodirjan GT2/863 RT 69 RW 20 Pringgokusuman Gedongtengen",
+        "pemimpin": "Murnihati",
+        "no_sk": "018/KPTS/TAHUN 2020",
+        "tanggal_berdiri": "9/17/2013"
+    },
+    {
+        "name": "Bank Sampah Sawo 25\n",
+        "latitude": -7.79519444444444,
+        "longitude": 110.355805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Notoyudan RW 25 Pringgokusuman Gedongtengen",
+        "pemimpin": "Sumaryani",
+        "no_sk": "020 / KPTS / TAHUN 2020",
+        "tanggal_berdiri": "9/1/2020"
+    },
+    {
+        "name": "Bank Sampah Sitigunan\n",
+        "latitude": -7.796,
+        "longitude": 110.356027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngampilan NG l/28 RT 02 RW 01 Ngampilan",
+        "pemimpin": "Atika Irmawati",
+        "no_sk": "04/KPTS/KNG/Ill/2020",
+        "tanggal_berdiri": "10/14/2018"
+    },
+    {
+        "name": "Bank Sampah Ngudi Rejeki 1\n",
+        "latitude": -7.79655555555556,
+        "longitude": 110.355444444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Ngampilan RT 03 RW 01 Ngampilan",
+        "pemimpin": "Puji Lestari",
+        "no_sk": "07/KEP/KNG/IV/1018",
+        "tanggal_berdiri": "25 April 2018"
+    },
+    {
+        "name": "Bank Sampah Migunani Ngampilan\n",
+        "latitude": -7.79680555555556,
+        "longitude": 110.356083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngampilan RT 04 RW 01 Ngampilan",
+        "pemimpin": "Juli Astuti Pantja Dewi",
+        "no_sk": "08/KEP/KNG/IV/2018",
+        "tanggal_berdiri": "4/25/2018"
+    },
+    {
+        "name": "Bank Sampah Nawa Rejo\n",
+        "latitude": -7.79833333333333,
+        "longitude": 110.356638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngampilan RW 2 Ngampilan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Kita\n",
+        "latitude": -7.79916666666667,
+        "longitude": 110.357027777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Halaman kebun RT 15 /RW 03 Ngampilan",
+        "pemimpin": "Herliana Indah S",
+        "no_sk": "04/KPTS/KNG/III/2016",
+        "tanggal_berdiri": "3/22/2016"
+    },
+    {
+        "name": "Bank Sampah Sanggup\n",
+        "latitude": -7.79616666666667,
+        "longitude": 110.3585,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngampilan RW 5",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Cendrawasih\n",
+        "latitude": -7.79705555555556,
+        "longitude": 110.36175,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pathuk RT 36 RW 07 Ngampilan",
+        "pemimpin": "Winarti Nurhidayati",
+        "no_sk": "06/KEP/KNG/IV/2018",
+        "tanggal_berdiri": "2/1/2016"
+    },
+    {
+        "name": "Bank Sampah Amanah \n",
+        "latitude": -7.79847222222222,
+        "longitude": 110.360055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngadiwinatan Ng 1/1039 RT 52 RW 11 Ngampilan",
+        "pemimpin": "Sulasmi",
+        "no_sk": "11/KPTS/KNG/III/2022",
+        "tanggal_berdiri": "3/9/2020"
+    },
+    {
+        "name": "Bank Sampah Lestari Ngampilan\n",
+        "latitude": -7.79997222222222,
+        "longitude": 110.361111111111,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Ngadiwinatan NG 1/1274 RT 60 RW 12 Ngampilan",
+        "pemimpin": "Karyanti Budi Lestari",
+        "no_sk": "19/KPTS/KNG/XI/2021",
+        "tanggal_berdiri": "10/26/2014"
+    },
+    {
+        "name": "Bank Sampah Taman Bersehri\n",
+        "latitude": -7.79955555555556,
+        "longitude": 110.359638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngadiwinatan NG I/132 RT 66 RW 13 Ngampilan",
+        "pemimpin": "Tutik Handayani",
+        "no_sk": "09/KPTS/NG/XII/2015",
+        "tanggal_berdiri": "9/17/2017"
+    },
+    {
+        "name": "Bank Sampah Mekar Melati\n",
+        "latitude": -7.8025,
+        "longitude": 110.354888888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Serangan Ng 2/138, Rt.06, Rw.01, kel. Notoprajan, kec. Ngampilan, Yogyakarta",
+        "pemimpin": "Siti Eliska Marjamiati",
+        "no_sk": "48/KEP/NT/X/2020",
+        "tanggal_berdiri": "5/22/2018"
+    },
+    {
+        "name": "Bank Sampah Serangan Kudu Resik\n",
+        "latitude": -7.80375,
+        "longitude": 110.355972222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Serangan.NG 2 No 216 RT 14 RW 02 Notoprajan Ngampilan Yogyakarta",
+        "pemimpin": "Ami Restianawati",
+        "no_sk": "51/KPTS/NT/2021",
+        "tanggal_berdiri": "3/15/2015"
+    },
+    {
+        "name": "Bank Sampah Pilah Pilah Mandiri\n",
+        "latitude": -7.80519444444444,
+        "longitude": 110.355944444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Gendingan RT 17 RW 03 Notoprajan Ngampilan",
+        "pemimpin": "Dwi Lestari Harminingsih",
+        "no_sk": "52/KEP/NT/X/2020",
+        "tanggal_berdiri": "6/15/2013"
+    },
+    {
+        "name": "Bank Sampah Ubet Tejo Mandiri\n",
+        "latitude": -7.80780555555556,
+        "longitude": 110.35425,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tejakusuma RT 27 RW 04 Notoprajan",
+        "pemimpin": "Winarni tristiyanti",
+        "no_sk": "53/KEP/NT/X /2020",
+        "tanggal_berdiri": "6/5/2010"
+    },
+    {
+        "name": "Bank Sampah Pokoke Resik\n",
+        "latitude": -7.80183333333333,
+        "longitude": 110.357444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 05 Notoprajan Ngampilan",
+        "pemimpin": "Faizah Nuri",
+        "no_sk": "51/KEP/NT/X/TAHUN 2020",
+        "tanggal_berdiri": "3/2/2014"
+    },
+    {
+        "name": "Bank Sampah Noto Resik Mandiri\n",
+        "latitude": -7.80388888888889,
+        "longitude": 110.357916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RK Notoprajan RW 6 Ngampilan",
+        "pemimpin": "Tri Sudiono",
+        "no_sk": "51/KEP/NT/X/TAHUN 2020",
+        "tanggal_berdiri": "6/5/2014"
+    },
+    {
+        "name": "Bank Sampah Pelangi\n",
+        "latitude": -7.80391666666667,
+        "longitude": 110.357888888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Notoprajan NG.II/713, RT.41 RW 07 Ngampilan",
+        "pemimpin": "Sri Untari Umiatun",
+        "no_sk": "56/KEP/NT/X/2020",
+        "tanggal_berdiri": "8/1/2018"
+    },
+    {
+        "name": "Bank Sampah Surolaras\n",
+        "latitude": -7.80263888888889,
+        "longitude": 110.359666666667,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Komplek Masjid Taqwa Suronatan RW 8 Notoprajan Ngampilan",
+        "pemimpin": "Ahmad Sumitro",
+        "no_sk": "51/KEP/NT/X/TAHUN 2020",
+        "tanggal_berdiri": "1/7/2012"
+    },
+    {
+        "name": "Bank Sampah BCL\n",
+        "latitude": -7.80913888888889,
+        "longitude": 110.348305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln Pamularsih no 15 RT 08 RW 02 Patangpuluhan Wirobrajan",
+        "pemimpin": "Emiliana Eko Yuliani",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/7/2008"
+    },
+    {
+        "name": "Bank Sampah Melati\n",
+        "latitude": -7.81002777777778,
+        "longitude": 110.346111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Patangpuluhan wb3/381 RT 18 RW 03 Wirobrajan",
+        "pemimpin": "Marzunik",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/15/2015"
+    },
+    {
+        "name": "Bank Sampah Kuncup Mekar\n",
+        "latitude": -7.81077777777778,
+        "longitude": 110.346388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Dorodasih No 517 RT 19 RW 04 Patangpuluhan Wirobrajan",
+        "pemimpin": "Mulyanti Hartini",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/10/2019"
+    },
+    {
+        "name": "Bank Sampah Bugis\n",
+        "latitude": -7.81152777777778,
+        "longitude": 110.349888888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jln Sugeng Jerobi 571 RT 33 RW 06 Patangpuluhan Wirobrajan",
+        "pemimpin": "Siti Mulyati",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/31/2014"
+    },
+    {
+        "name": "Bank Sampah Pareanom 7\n",
+        "latitude": -7.81113888888889,
+        "longitude": 110.350888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Pareanom no.7, RT 36/RW 07, Patangpuluhan, Wirobrajan, Yogyakarta.",
+        "pemimpin": "Wahyu Endah P.",
+        "no_sk": "9A Tahun 2013",
+        "tanggal_berdiri": "9/18/2013"
+    },
+    {
+        "name": "Bank Sampah Sindu Rukun\n",
+        "latitude": -7.80869444444444,
+        "longitude": 110.350972222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Letjen S Parman No 87 R 41/08 RW 8 Patangpuluhan Wirobrajan",
+        "pemimpin": "Suwanti Rahayu",
+        "no_sk": "025/KEP/PTP/X/2021",
+        "tanggal_berdiri": "7/8/2014"
+    },
+    {
+        "name": "Bank Sampah Muda Bersemi\n",
+        "latitude": -7.80836111111111,
+        "longitude": 110.351222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sindurejan RW 10, Patangpuluhan, Wirobrajan Yogyakarta",
+        "pemimpin": "Azharul Hamdi",
+        "no_sk": "-",
+        "tanggal_berdiri": "10/28/2017"
+    },
+    {
+        "name": "Bank Sampah Serasi\n",
+        "latitude": -7.80155555555556,
+        "longitude": 110.348694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 2/ RW 1 Wirobrajan",
+        "pemimpin": "Samidah, S.Pd",
+        "no_sk": "07/KEP/WB/III/2021",
+        "tanggal_berdiri": "5/22/2015"
+    },
+    {
+        "name": "Bank Sampah Maju Jaya\n",
+        "latitude": -7.80205555555556,
+        "longitude": 110.349361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Wirobrajan wb 2 / 223 RT 06/ RW 02",
+        "pemimpin": "Bernadetta Harni Sulastri",
+        "no_sk": "03/KTPS/WB/2016",
+        "tanggal_berdiri": "4/28/2013"
+    },
+    {
+        "name": "Bank Sampah Wira Lestari\n",
+        "latitude": -7.80352777777778,
+        "longitude": 110.347805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Setyaki No 19 RT 20/RW 04 Wirobrajan, Yogyakarta",
+        "pemimpin": "Sumarmi",
+        "no_sk": "30/KEP/WB/IX/2021",
+        "tanggal_berdiri": "7/15/2012"
+    },
+    {
+        "name": "Bank Sampah Wira Resik\n",
+        "latitude": -7.80211111111111,
+        "longitude": 110.352444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Abimanyu No 37 25/05 Wirobrajan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Wira Asri 6\n",
+        "latitude": -7.80272222222222,
+        "longitude": 110.353611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Abimanyu RT/RW 29/06 Wirobrajan",
+        "pemimpin": "Muslimah",
+        "no_sk": "28/KEP/WB/IX/2021",
+        "tanggal_berdiri": "2/28/2019"
+    },
+    {
+        "name": "Bank Sampah Wira Sejahtera\n",
+        "latitude": -7.80397222222222,
+        "longitude": 110.352083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gg. Werkudoro WB2/177 Rt 36 RW 07 Wirobrajan",
+        "pemimpin": "Hj. Sumianingsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/29/2019"
+    },
+    {
+        "name": "Bank Sampah Wira Asri 08\n",
+        "latitude": -7.80558333333333,
+        "longitude": 110.351472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Puntodewo no 12 RT 37 RW 08 Wirobrajan",
+        "pemimpin": "Tri Yakti Handayani",
+        "no_sk": "04/KEP/WB/Iii/2021",
+        "tanggal_berdiri": "5/10/2014"
+    },
+    {
+        "name": "Bank Sampah Wira Peni \n",
+        "latitude": -7.80563888888889,
+        "longitude": 110.353194444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl. Kresno No. 700 RT 40 RW 09 Wirobrajan",
+        "pemimpin": "Samidah, S.Pd",
+        "no_sk": "07/KEP/WB/III/2021",
+        "tanggal_berdiri": "5/22/2015"
+    },
+    {
+        "name": "Bank Sampah Arjuna\n",
+        "latitude": -7.80441666666667,
+        "longitude": 110.347527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Arjuna 37 45/10 RW 10 Wirobrajan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Wira Nakula\n",
+        "latitude": -7.80547222222222,
+        "longitude": 110.348972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "JL. Nakula No. 11 RT 51 RW 11 Wirobrajan",
+        "pemimpin": "Titus Suwantiro",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/23/2018"
+    },
+    {
+        "name": "Bank Sampah Kencana Mandiri\n",
+        "latitude": -7.80613888888889,
+        "longitude": 110.34825,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Sadewa no. 28 D Wirobrajan Yogyakarta",
+        "pemimpin": "Yuniar Bahari",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/20/2017"
+    },
+    {
+        "name": "Bank Sampah Setaman\n",
+        "latitude": -7.80619444444444,
+        "longitude": 110.345944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ketanggungan wb2/465.rt 58 RW 12",
+        "pemimpin": "Titi Purwati",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/3/2022"
+    },
+    {
+        "name": "Bank Sampah Sari Arta\n",
+        "latitude": -7.79758333333333,
+        "longitude": 110.370083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 01 Jagalan Ledoksari Purwokinanti Pakualaman",
+        "pemimpin": "Sri Yuntari",
+        "no_sk": "11/KEP/PWK/2022",
+        "tanggal_berdiri": "5/15/2014"
+    },
+    {
+        "name": "Bank Sampah Sumringah\n",
+        "latitude": -7.80091666666667,
+        "longitude": 110.371222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Jagalan No 9 RT 9 RW 2 Purwokinanti Pakualaman",
+        "pemimpin": "Erna Lestari",
+        "no_sk": "12/KEP/PWK/2022",
+        "tanggal_berdiri": "10/11/2018"
+    },
+    {
+        "name": "Bank Sampah Serba Guna\n",
+        "latitude": -7.79886111111111,
+        "longitude": 110.371416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedung Serba Guna RW 4 Purwokinanti Pakualaman",
+        "pemimpin": "Woro Kapti",
+        "no_sk": "16/KEP/PWK/2022",
+        "tanggal_berdiri": "2015"
+    },
+    {
+        "name": "Bank Sampah Migunani Asri\n",
+        "latitude": -7.79844444444444,
+        "longitude": 110.3715,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Purwokinanti PA1/235 RT 26 RW 5 Pakualaman",
+        "pemimpin": "Susanty",
+        "no_sk": "15/KEP/2022",
+        "tanggal_berdiri": "12/12/2021"
+    },
+    {
+        "name": "Bank Sampah Pundi Kinanti\n",
+        "latitude": -7.79722222222222,
+        "longitude": 110.37225,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Juminahan No. 14 RT 29 RW 06 Purwokinanti Pakualaman",
+        "pemimpin": "Veronica Sri Esti Wuryani",
+        "no_sk": "17/KEP/PWK/2017",
+        "tanggal_berdiri": "9/23/2016"
+    },
+    {
+        "name": "Bank Sampah Arto Moro Purwokinanti\n",
+        "latitude": -7.79755555555556,
+        "longitude": 110.374722222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Purwanggan PA 1 No 549 RT 34 RW 07 Purwokinanti Pakualaman",
+        "pemimpin": "Supadmi",
+        "no_sk": "18 /KEP / PWK/ 2017",
+        "tanggal_berdiri": "5/11/2014"
+    },
+    {
+        "name": "Bank Sampah Jurit Wolu\n",
+        "latitude": -7.79883333333333,
+        "longitude": 110.374444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Surengjuritan PA1/596 RT 27 RW 09 Purwokinanti Pakualaman",
+        "pemimpin": "Dorothea Tursilo Rini",
+        "no_sk": "30/KEP/PWK/2016",
+        "tanggal_berdiri": "12/15/2013"
+    },
+    {
+        "name": "Bank Sampah Pujo Sejahtera\n",
+        "latitude": -7.79988888888889,
+        "longitude": 110.373833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pujowinatan RT 43 RW 09 Purwokinanti Pakualaman",
+        "pemimpin": "Alfiah",
+        "no_sk": "06/KEP/2019/1-3-2019",
+        "tanggal_berdiri": "10/10/2016"
+    },
+    {
+        "name": "Bank Sampah Pundi Arta\n",
+        "latitude": -7.79830555555556,
+        "longitude": 110.376194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Puro Belakang RT 46 RW 10 Purwokinanti Pakualaman",
+        "pemimpin": "Rini Setyaningsih",
+        "no_sk": "16/KEP/PWK/2022",
+        "tanggal_berdiri": "2/14/2018"
+    },
+    {
+        "name": "Bank Sampah Giri Setunggal\n",
+        "latitude": -7.79947222222222,
+        "longitude": 110.377333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gunung ketur pa2/116 RT 04/ RW 01 Gunungketur Pakualaman",
+        "pemimpin": "Septi Sulistiyanti",
+        "no_sk": "31/KEP/2021",
+        "tanggal_berdiri": "1/25/2015"
+    },
+    {
+        "name": "Bank Sampah Greget Rereget\n",
+        "latitude": -7.79883333333333,
+        "longitude": 110.378972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gunung Ketur PA 2/241 RT 06/ RW 02 Pakualaman",
+        "pemimpin": "Rochmad Budi",
+        "no_sk": "33/KEP/2015",
+        "tanggal_berdiri": "4/20/2014"
+    },
+    {
+        "name": "Bank Sampah Kid Pag\n",
+        "latitude": -7.79944444444444,
+        "longitude": 110.379833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gunungketur  PA 2/294 RW 3 Pakualaman",
+        "pemimpin": "Yuni Lestari",
+        "no_sk": "33/KEP/20212",
+        "tanggal_berdiri": "8/2/2021"
+    },
+    {
+        "name": "Bank Sampah Giri Cemara\n",
+        "latitude": -7.79980555555556,
+        "longitude": 110.379472222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Suryopranoto gg Mangga PA 2/364 RW 4 Gunungketur Pakualaman",
+        "pemimpin": "Fransisca Romana Sirwatini / RINA",
+        "no_sk": "34/KEP/GK/2021",
+        "tanggal_berdiri": "8/15/2015"
+    },
+    {
+        "name": "Bank Sampah Alamanda\n",
+        "latitude": -7.80069444444444,
+        "longitude": 110.379666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 05 Gunungketur Pakualaman",
+        "pemimpin": "Sri Widaryati",
+        "no_sk": "35/kep/2021",
+        "tanggal_berdiri": "1/2/2022"
+    },
+    {
+        "name": "Bank Sampah Soka 6\n",
+        "latitude": -7.80016666666667,
+        "longitude": 110.377666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gang anggrek PA II no 148. Gunungketur Pakualaman",
+        "pemimpin": "A Ririn ari laksito",
+        "no_sk": "36/KEP/2021",
+        "tanggal_berdiri": "12/10/2018"
+    },
+    {
+        "name": "Bank Sampah Blazent\n",
+        "latitude": -7.80269444444444,
+        "longitude": 110.377527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Margoyasan Pa 2/514 RT 27 RW 07 Gunungketur Pakualaman",
+        "pemimpin": "Esti Hariyani",
+        "no_sk": "37/KEP/2021",
+        "tanggal_berdiri": "4/24/2017"
+    },
+    {
+        "name": "Bank Sampah Bawono\n",
+        "latitude": -7.80288888888889,
+        "longitude": 110.376472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Aula Perum Lapas Wirogunan Gunung ketur Pakualaman",
+        "pemimpin": "Kartikawati Safitri Dewi",
+        "no_sk": "37A/KEP/2021",
+        "tanggal_berdiri": "2/5/2015"
+    },
+    {
+        "name": "Bank Sampah Kaparesik Nawa\n",
+        "latitude": -7.80080555555556,
+        "longitude": 110.374027777778,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "RW 09 Kampung Kauman, Gunung Ketur, Pakualaman",
+        "pemimpin": "Martini",
+        "no_sk": "30/KEP/2021",
+        "tanggal_berdiri": "8/4/2019"
+    },
+    {
+        "name": "Bank Sampah Suryo Resik Gedongkiwo\n",
+        "latitude": -7.81116666666667,
+        "longitude": 110.354111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan RT 2 RW 01 Gedongkiwo Mantrijeron",
+        "pemimpin": "Endah Oriyani",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "8/16/2016"
+    },
+    {
+        "name": "Bank Sampah Surya Mandiri\n",
+        "latitude": -7.809309,
+        "longitude": 110.3556845,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan 12/02 RW 2 Gedongkiwo Mantrijeron",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Suryo Jaya\n",
+        "latitude": -7.81108333333333,
+        "longitude": 110.355777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan 18/05 RW 5 Gedongkiwo Mantrijeron",
+        "pemimpin": "Yuni Kurniawati",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "11/3/2018"
+    },
+    {
+        "name": "Bank Sampah Melati Muda\n",
+        "latitude": -7.81194444444444,
+        "longitude": 110.35575,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan 32/06 Gedongkiwo Mantrijeron",
+        "pemimpin": "Rjendra Seno",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/24/2012"
+    },
+    {
+        "name": "Bank Sampah Makmur Sejahtera\n",
+        "latitude": -7.80927777777778,
+        "longitude": 110.356027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan RT 27 RW 07 Gedongkiwo Mantrijeron",
+        "pemimpin": "Poniyem",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "5/12/2017"
+    },
+    {
+        "name": "Bank Sampah Brangkas Mandiri\n",
+        "latitude": -7.81377777777778,
+        "longitude": 110.354944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Gedongkiwo 13 RW 08",
+        "pemimpin": "Taliman",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "3/23/2013"
+    },
+    {
+        "name": "Bank Sampah Candra Usaha\n",
+        "latitude": -7.81597222222222,
+        "longitude": 110.355166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedong Kiwo Mj 1/904 49/10 RW 10 Gedongkiwo Mantrijeron",
+        "pemimpin": "Surahmat",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "8/18/2017"
+    },
+    {
+        "name": "Bank Sampah PA-Q-ONE\n",
+        "latitude": -7.81836111111111,
+        "longitude": 110.352722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryowijayan 55/11 Gedongkiwo Mantrijeron",
+        "pemimpin": "Widhyar Princessiasnty",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/11/2018"
+    },
+    {
+        "name": "Bank Sampah PROMAS\n",
+        "latitude": -7.81758333333333,
+        "longitude": 110.355138888889,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Jl. Prapanca No 09 RT/RW 59/12 Gedongkiwo Mantrijeron Yogyakarta",
+        "pemimpin": "Ertanto",
+        "no_sk": "-",
+        "tanggal_berdiri": "5/10/2014"
+    },
+    {
+        "name": "Bank Sampah Bintang Sejahtera\n",
+        "latitude": -7.81827777777778,
+        "longitude": 110.352472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 68 RW 14 Gedongkiwo Mantrijeron",
+        "pemimpin": "Sayuti",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/10/2017"
+    },
+    {
+        "name": "Bank Sampah RENEZ'15\n",
+        "latitude": -7.8205,
+        "longitude": 110.352111111111,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "RT 72 RW 15 Gedongkiwo Mantrijeron",
+        "pemimpin": "Rohadi",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "8/16/2016"
+    },
+    {
+        "name": "Bank Sampah Rigen\n",
+        "latitude": -7.81855555555556,
+        "longitude": 110.353222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedongkiwo RT 77 RW 16 Mantrijeron",
+        "pemimpin": "Bambang Sumantri",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/20/2017"
+    },
+    {
+        "name": "Bank Sampah Resik Gedongkiwo\n",
+        "latitude": -7.82163888888889,
+        "longitude": 110.353888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Dukuh MJ 1/1627 RT 78 RW 17 Gedongkiwo Mantrijeron",
+        "pemimpin": "Ambar Winarsih",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "1/16/2016"
+    },
+    {
+        "name": "Bank Sampah Maju Lestari \n",
+        "latitude": -7.81897222222222,
+        "longitude": 110.355944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Dukuh 85/18 Gedongkiwo Mantrijeron",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Suryo Gemati\n",
+        "latitude": -7.82016666666667,
+        "longitude": 110.358972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryodiningratan MJ 2/803 RT 40 RW 11 Mantrijeron Yogyakarta",
+        "pemimpin": "Binarni Kuswandari",
+        "no_sk": "22A/KEP/IX/2021",
+        "tanggal_berdiri": "9/10/2014"
+    },
+    {
+        "name": "Bank Sampah Ngudi Peni\n",
+        "latitude": -7.82125,
+        "longitude": 110.360888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kumendaman mj 2/390 RT 17 RW 05 Suryodiningratan Mantrijeron",
+        "pemimpin": "Santi Rahayuningsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/6/2013"
+    },
+    {
+        "name": "Bank Sampah Resik Lan Pikolen\n",
+        "latitude": -7.81475,
+        "longitude": 110.361888888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Kumendaman RT 20 RW 06  Suryodiningratan Mantrijeron",
+        "pemimpin": "Rita Indarsih",
+        "no_sk": "28/KEP/XI/2021",
+        "tanggal_berdiri": "1/25/2015"
+    },
+    {
+        "name": "Bank Sampah Arto Uwuh\n",
+        "latitude": -7.81722222222222,
+        "longitude": 110.361027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kumendaman MJ 2/530 RT 25 RW 07 Suryodiningratan Mantrijeron",
+        "pemimpin": "Rr. Desiari Ratnawati",
+        "no_sk": "27/KEP/XI/2021",
+        "tanggal_berdiri": "1/9/2014"
+    },
+    {
+        "name": "Bank Sampah Ngudi Resik\n",
+        "latitude": -7.81675,
+        "longitude": 110.360527777778,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Kumendaman RW 08 Suryodiningratan Mantrijeron",
+        "pemimpin": "",
+        "no_sk": "KEP/VII/2013",
+        "tanggal_berdiri": "9/24/2013"
+    },
+    {
+        "name": "Bank Sampah Suryo Mandiri\n",
+        "latitude": -7.81894444444444,
+        "longitude": 110.357416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryodiningratan Mj 2 No 652 RT 34 RW 10 Mantrijeron Yogyakarta",
+        "pemimpin": "Eny Susanti",
+        "no_sk": "-",
+        "tanggal_berdiri": "5/13/2016"
+    },
+    {
+        "name": "Bank Sampah Suryo Resik Suryodiningratan\n",
+        "latitude": -7.82125,
+        "longitude": 110.358805555556,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Suryodiningratan Mj 2/822 RT 44 RW 13 Mantrijeron Yogyakarta",
+        "pemimpin": "Munjiyah, Amk",
+        "no_sk": "04/ KEP / 2013",
+        "tanggal_berdiri": "12/8/2013"
+    },
+    {
+        "name": "Bank Sampah Comiba\n",
+        "latitude": -7.82094444444444,
+        "longitude": 110.359722222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jln Minggiran RT 51 RW 14 Suryodiningratan Mantrijeron",
+        "pemimpin": "Edi Pribantoro, ST",
+        "no_sk": "07/KEP/IX/2017",
+        "tanggal_berdiri": "6/19/2016"
+    },
+    {
+        "name": "Bank Sampah Suminar 15",
+        "latitude": -7.82241666666667,
+        "longitude": 110.359361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Minggiran No 28 RT 55 RW 15 Suryodiningratan Mantrijeron",
+        "pemimpin": "Sri Uning",
+        "no_sk": "28A/KEP/XI/2021/1 NOV 2021",
+        "tanggal_berdiri": "5/10/2015"
+    },
+    {
+        "name": "Bank Sampah Delima\n",
+        "latitude": -7.82011111111111,
+        "longitude": 110.363861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai Wismogoro RW 05 Mangkuyudan, Mantrijeron Yogyakarta",
+        "pemimpin": "Tri Ismiyati",
+        "no_sk": "05/KEP/MJ/2018",
+        "tanggal_berdiri": "1/8/2018"
+    },
+    {
+        "name": "Bank Sampah Sido Resik\n",
+        "latitude": -7.82055555555556,
+        "longitude": 110.363833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Mangkuyudan no 15. RT 22 RW 06 Mantrijeron",
+        "pemimpin": "Kesi mawarti",
+        "no_sk": "13/KEP/MJ/3/2017",
+        "tanggal_berdiri": "5/21/2017"
+    },
+    {
+        "name": "Bank Sampah Sido Nglumpuk \n",
+        "latitude": -7.82080555555556,
+        "longitude": 110.364305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mangkuyudan Mj 3 /345 Mantrijeron",
+        "pemimpin": "Maryati",
+        "no_sk": "12/KEP/MJ/I/2018",
+        "tanggal_berdiri": "1/14/2018"
+    },
+    {
+        "name": "Bank Sampah Resik 8\n",
+        "latitude": -7.82175,
+        "longitude": 110.361666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 26 RW 08 Mantrijeron",
+        "pemimpin": "KRT Herwanto Hartono SH",
+        "no_sk": "03/KEP/MJ/XII/2019",
+        "tanggal_berdiri": "12/23/2019"
+    },
+    {
+        "name": "Bank Sampah Seroja 12\n",
+        "latitude": -7.82316666666667,
+        "longitude": 110.366916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jogokaryan MJ 3/799 RW 12 Mantrijeron",
+        "pemimpin": "Elvy Dyah P",
+        "no_sk": "15/KEP/MJ/I/2022",
+        "tanggal_berdiri": "2/15/2016"
+    },
+    {
+        "name": "Bank Sampah Barokah\n",
+        "latitude": -7.82091666666667,
+        "longitude": 110.367611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Surami MJ 3/863",
+        "pemimpin": "Ari Prasetyaningsih",
+        "no_sk": "14/KEP/MJ/I/2022",
+        "tanggal_berdiri": "6/8/2014"
+    },
+    {
+        "name": "Bank Sampah Sido Piknik\n",
+        "latitude": -7.82069444444444,
+        "longitude": 110.366416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Surami MJ 3/846 RW 15 Mantrijeron",
+        "pemimpin": "Sri Ratna Sakti M",
+        "no_sk": "13/KEP/MJ/I/2022",
+        "tanggal_berdiri": "8/2/2015"
+    },
+    {
+        "name": "Bank Sampah RW 20\n",
+        "latitude": -7.81558333333333,
+        "longitude": 110.366527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Danunegaran MJ 3/928 RW 20 Mantrijeron",
+        "pemimpin": "Tutik Riwayati",
+        "no_sk": "10/KEP/MJ/I/2022",
+        "tanggal_berdiri": "1/7/2013"
+    },
+    {
+        "name": "Bank Sampah Panca Dana 19\n",
+        "latitude": -7.81613888888889,
+        "longitude": 110.367388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Danunegaran mj 3/1011 RW 19 Mantrijeron",
+        "pemimpin": "Tuti Sukastini",
+        "no_sk": "11/KEP/MJ/I/2022",
+        "tanggal_berdiri": "6/1/2014"
+    },
+    {
+        "name": "Bank Sampah Azalea\n",
+        "latitude": -7.81725,
+        "longitude": 110.366583333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Danunegaran MJ 3/1086 RT 65 RW 18 Mantrijeron",
+        "pemimpin": "Apri Suparyanti",
+        "no_sk": "12/KEP/MJ/I/2022",
+        "tanggal_berdiri": "4/15/2014"
+    },
+    {
+        "name": "Bank Sampah Srikandi 1\n",
+        "latitude": -7.8085,
+        "longitude": 110.361222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gebulen RT 05 RW 01 Patehan Kraton",
+        "pemimpin": "Dwi Lestari Iriani",
+        "no_sk": "25/TAHUN 2018",
+        "tanggal_berdiri": "5/25/2014"
+    },
+    {
+        "name": "Bank Sampah Pualam\n",
+        "latitude": -7.80908333333333,
+        "longitude": 110.363222222222,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Ngadisuryan KT I/63 RT 07 RW 02 Patehan Kraton",
+        "pemimpin": "Dwi Lestari Iriani",
+        "no_sk": "25/TAHUN 2018",
+        "tanggal_berdiri": "5/25/2014"
+    },
+    {
+        "name": "Bank Sampah Manunggal Warga \n",
+        "latitude": -7.81027777777778,
+        "longitude": 110.36125,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln. Ngadisuryan Gang Abdulhadi",
+        "pemimpin": "Wahyuni Ati",
+        "no_sk": "03/KPTS/V/2022",
+        "tanggal_berdiri": "9/8/2012"
+    },
+    {
+        "name": "Bank Sampah PSM Patehan Hijau \n",
+        "latitude": -7.81186111111111,
+        "longitude": 110.360694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl.Patehan Lor 5 A RT.18 RW.04 Patehan Kel.Patehan Kemantren Kraton",
+        "pemimpin": "Agus Wijayanto",
+        "no_sk": "08/KPTS/V/2022",
+        "tanggal_berdiri": "12/15/2011"
+    },
+    {
+        "name": "Bank Sampah Gading Asri \n",
+        "latitude": -7.81330555555556,
+        "longitude": 110.360416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jalan Patehan kidul 28 Patehan Kraton",
+        "pemimpin": "Sri Legati",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/21/2013"
+    },
+    {
+        "name": "Bank Sampah Damayanti Enam\n",
+        "latitude": -7.81244444444444,
+        "longitude": 110.358944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Nagan Tengah 15 B RW 6 Patehan Kraton",
+        "pemimpin": "Sudiyono",
+        "no_sk": "23/2018",
+        "tanggal_berdiri": "4/24/2013"
+    },
+    {
+        "name": "Bank Sampah Dadi Rukun \n",
+        "latitude": -7.81225,
+        "longitude": 110.357416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Nagan Tengah 27 RT 27 RW 07 Patehan Kraton Yogyakarta 55133",
+        "pemimpin": "Lanjar Siyanti, STP",
+        "no_sk": "05/KPTS/V/2022",
+        "tanggal_berdiri": "1/1/2014"
+    },
+    {
+        "name": "Bank Sampah Kelompok Wolu\n",
+        "latitude": -7.81075,
+        "longitude": 110.360138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Taman kt 1 No.335 RT 32 RW 08 Patehan Kraton",
+        "pemimpin": "Aqulina hartati",
+        "no_sk": "21/2018",
+        "tanggal_berdiri": "2/10/2018"
+    },
+    {
+        "name": "Bank Sampah Tiga Empat \n",
+        "latitude": -7.8105,
+        "longitude": 110.358944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Taman KT 1/RT 34, RW 09, Patehan, Kraton",
+        "pemimpin": "Ninik ainiyah",
+        "no_sk": "07/KPTS/V/2022",
+        "tanggal_berdiri": "3/23/2022"
+    },
+    {
+        "name": "Bank Sampah Kelompok Sedoso\n",
+        "latitude": -7.80861111111111,
+        "longitude": 110.358805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Taman RT 32/08, Patehan ,Kraton, Yogyakarta",
+        "pemimpin": "Tatang",
+        "no_sk": "08/KPTS/V2022",
+        "tanggal_berdiri": "12/12/2010"
+    },
+    {
+        "name": "Bank Sampah Langen Ngudi Rejeki\n",
+        "latitude": -7.81269444444444,
+        "longitude": 110.363833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Langenarjan Lor No.3, RT 04/RW 02 Panembahan Kraton",
+        "pemimpin": "Sri Astuti",
+        "no_sk": "11 tahun 2018 / 23 Agustus 2018",
+        "tanggal_berdiri": "1/18/2017"
+    },
+    {
+        "name": "Bank Sampah Ngudi Rejeki 03\n",
+        "latitude": -7.81177777777778,
+        "longitude": 110.365305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Langenastran lor 18 RT 07 RW 03 Panembahan Kraton",
+        "pemimpin": "Wuriningsih",
+        "no_sk": "11.03 tahun 2018",
+        "tanggal_berdiri": "8/23/2018"
+    },
+    {
+        "name": "Bank Sampah Siliran Santika\n",
+        "latitude": -7.81341666666667,
+        "longitude": 110.367805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Siliran Lor No 21 Panembahan Kraton Yogyakarta 12/04",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Berkah\n",
+        "latitude": -7.81261111111111,
+        "longitude": 110.366888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 5 Panembahan Kraton",
+        "pemimpin": "Wati Lili",
+        "no_sk": "35/2014",
+        "tanggal_berdiri": "8/20/2014"
+    },
+    {
+        "name": "Bank Sampah Sedyorahayu\n",
+        "latitude": -7.81133333333333,
+        "longitude": 110.368361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln Madyosuro RT 19 RW 06 Panembahan Kraton",
+        "pemimpin": "Yanti Sulistyowati",
+        "no_sk": "11.06 tahun 2018",
+        "tanggal_berdiri": "3/30/2017"
+    },
+    {
+        "name": "Bank Sampah Agawe Resik\n",
+        "latitude": -7.80716666666667,
+        "longitude": 110.366944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pos RW 7 Mantrigawen Kidul Panembahan Kraton",
+        "pemimpin": "Setyo Mardining R",
+        "no_sk": "-",
+        "tanggal_berdiri": "5/15/2015"
+    },
+    {
+        "name": "Bank Sampah Surya Indah\n",
+        "latitude": -7.80902777777778,
+        "longitude": 110.364138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryoputran PB III/29 RT 27 RW 08 Panembahan Kraton Yogyakarta",
+        "pemimpin": "Pinahayu",
+        "no_sk": "04/23 maret 2017",
+        "tanggal_berdiri": "4/27/2013"
+    },
+    {
+        "name": "Bank Sampah Surya Mandiri\n",
+        "latitude": -7.80902777777778,
+        "longitude": 110.364138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryoputran PB 3/ 48 RW 9 Panembahan Kraton",
+        "pemimpin": "Sugiyanti",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/5/2022"
+    },
+    {
+        "name": "Bank Sampah Surya Sepuluh\n",
+        "latitude": -7.80938888888889,
+        "longitude": 110.36475,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Suryoputran KT II / 288 RT 036 RW 10 Panembahan Kraton",
+        "pemimpin": "Catur Puji Astuti",
+        "no_sk": "19 Tahun 2015",
+        "tanggal_berdiri": "12/10/2015"
+    },
+    {
+        "name": "Bank Sampah Selo Asih\n",
+        "latitude": -7.80688888888889,
+        "longitude": 110.366805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl P.Mangkurat No 6 RW 11 Panembahan Kraton",
+        "pemimpin": "Rahmad Budi Santoso",
+        "no_sk": "11.11 tahun 2018",
+        "tanggal_berdiri": "4/4/2016"
+    },
+    {
+        "name": "Bank Sampah Sumber Rejeki\n",
+        "latitude": -7.80769444444444,
+        "longitude": 110.366861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Panembahan PBII/ 252 RT 44/RW 12",
+        "pemimpin": "Sapto Rahardjo",
+        "no_sk": "11/12 tahun 2018No sk 11/12 tahun 2018",
+        "tanggal_berdiri": "8/24/2018"
+    },
+    {
+        "name": "Bank Sampah Makmur Jaya\n",
+        "latitude": -7.80772222222222,
+        "longitude": 110.367222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 13, Jl Pakaryan RT 49 RW 13 panembahan Kraton Yogyakarta",
+        "pemimpin": "Suhartoyo",
+        "no_sk": "11.13 Tahun 2018",
+        "tanggal_berdiri": "10/11/2015"
+    },
+    {
+        "name": "Bank Sampah Suryomentaraman Bersinar\n",
+        "latitude": -7.80744444444444,
+        "longitude": 110.366722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln. Mangunegaran Kidul no 20 RT 52 RW 14",
+        "pemimpin": "Suharti,SS",
+        "no_sk": "11.14 Tahun 2018",
+        "tanggal_berdiri": "12/25/2014"
+    },
+    {
+        "name": "Bank Sampah Sedyo Rejeki\n",
+        "latitude": -7.80491666666667,
+        "longitude": 110.366638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Wijilan Pb 1/59 63/16 RW 16 Panembahan Kraton",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Resik Untung\n",
+        "latitude": -7.80475,
+        "longitude": 110.367083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 17 Panembahan Kraton",
+        "pemimpin": "Dewi rachmawati",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/14/2017"
+    },
+    {
+        "name": "Bank Sampah Guyub Rukun 18\n",
+        "latitude": -7.80527777777778,
+        "longitude": 110.364194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mangunegaran Kidul RT 72 RW 18 Panembahan Kraton",
+        "pemimpin": "Rahmat",
+        "no_sk": "-",
+        "tanggal_berdiri": "3/10/2022"
+    },
+    {
+        "name": "Bank Sampah Awit Resik\n",
+        "latitude": -7.79952777777778,
+        "longitude": 110.370166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ratmakan GMI/614 RT 24 RW 07 Kelurahan Ngupasan Gondomanan",
+        "pemimpin": "Sumaryatin Haryono",
+        "no_sk": "009/KPTS/NS/2021",
+        "tanggal_berdiri": "10/15/2013"
+    },
+    {
+        "name": "Bank Sampah Gerezek bank\n",
+        "latitude": -7.80097222222222,
+        "longitude": 110.370722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ratmakan RT 29 RW 08, Ngupasan, Gondomanan",
+        "pemimpin": "Evi Erawati",
+        "no_sk": "028/KPTS/X/2021",
+        "tanggal_berdiri": "9/24/2013"
+    },
+    {
+        "name": "Bank Sampah Migunani Ngupasan\n",
+        "latitude": -7.8016224,
+        "longitude": 110.3615215,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Kauman RT 35/ RW 10 Ngupasan Gondomanan",
+        "pemimpin": "Tukinem",
+        "no_sk": "02/KPTS/1/2019",
+        "tanggal_berdiri": "2014"
+    },
+    {
+        "name": "Bank Sampah Mesem\n",
+        "latitude": -7.80275,
+        "longitude": 110.363416666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Kauman RT 39 RW 11 Ngupasan Gondomanan  Yogyakarta",
+        "pemimpin": "Arissa Sri Haryati",
+        "no_sk": "24 KIP/20/2015",
+        "tanggal_berdiri": "9/23/2013"
+    },
+    {
+        "name": "Bank Sampah Mitra Insani\n",
+        "latitude": -7.8045,
+        "longitude": 110.361083333333,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Jalan Jagang RW 12, Ngupasan, Gondomanan",
+        "pemimpin": "Siti Askyah",
+        "no_sk": "02/KPTS/1/2019",
+        "tanggal_berdiri": "3/30/2012"
+    },
+    {
+        "name": "Bank Sampah Barokah Ngupasan\n",
+        "latitude": -7.80327777777778,
+        "longitude": 110.361222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 13 Kauman Ngupasan Gondomanan",
+        "pemimpin": "Mery",
+        "no_sk": "02/KPTS/1/2019",
+        "tanggal_berdiri": "3/30/2021"
+    },
+    {
+        "name": "Bank Sampah Kusuma Pertiwi\n",
+        "latitude": -7.80330555555556,
+        "longitude": 110.367888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "JLN Ibu Ruswo 45 RT 6 RW 2 Prawirodirjan Gondomanan",
+        "pemimpin": "Endang Yuni Sunarni",
+        "no_sk": "06/KEP/PWO/2022",
+        "tanggal_berdiri": "9/5/2018"
+    },
+    {
+        "name": "Bank Sampah Mandiri Damai Bersatu\n",
+        "latitude": -7.80488888888889,
+        "longitude": 110.373777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 28 RW 10, Prawirodirjan Gondomanan",
+        "pemimpin": "Djumiati",
+        "no_sk": "06/KEP/PWD/2022",
+        "tanggal_berdiri": "6/10/2014"
+    },
+    {
+        "name": "Bank Sampah Nurani Lestari\n",
+        "latitude": -7.80705555555556,
+        "longitude": 110.371305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 11 Prawirodirjan Gondomanan",
+        "pemimpin": "Nuriyanti",
+        "no_sk": "32/KEP/2019",
+        "tanggal_berdiri": "11/10/2013"
+    },
+    {
+        "name": "Bank Sampah Sumber Mulyo\n",
+        "latitude": -7.80677777777778,
+        "longitude": 110.372222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 12 Prawirodirjan Gondomanan",
+        "pemimpin": "Martini",
+        "no_sk": "06/KEP/PWD/2022",
+        "tanggal_berdiri": "6/10/2022"
+    },
+    {
+        "name": "Bank Sampah Sejahtera 17\n",
+        "latitude": -7.80575,
+        "longitude": 110.374083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 56 RW 17 Prawirodirjan Gondomanan",
+        "pemimpin": "Suprapti",
+        "no_sk": "06/KEP/PWD/2022",
+        "tanggal_berdiri": "2/7/2018"
+    },
+    {
+        "name": "Bank Sampah Bersatu\n",
+        "latitude": -7.81047222222222,
+        "longitude": 110.370333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Dipowinatan RT 01 RW 01 Keparakan Mergangsan",
+        "pemimpin": "Nugraheni Fitri Astuti",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Dahlia\n",
+        "latitude": -7.8105482,
+        "longitude": 110.3705293,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ruang Publik Dipowinatan RT 12 RW 03",
+        "pemimpin": "Musiyem",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Cinta Bersih\n",
+        "latitude": -7.81319444444444,
+        "longitude": 110.36975,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pujokusuman mg 1/341 RT 18 RW 04 Keparakan Mergangsan",
+        "pemimpin": "Ir Heryuniarti",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Pujarima\n",
+        "latitude": -7.81222222222222,
+        "longitude": 110.371,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pujokusuman mg 1/467 RT 21 RW 05 Keparakan Mergangsan",
+        "pemimpin": "Dwi Endang Murwati",
+        "no_sk": "15/KPTS/KEP/2022",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Lumbung Artha\n",
+        "latitude": -7.81341666666667,
+        "longitude": 110.371,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pujokusuman RT 24 RW 06 Keparakan Mergangsan",
+        "pemimpin": "Avodrin dunilita",
+        "no_sk": "-",
+        "tanggal_berdiri": "09 February 2014"
+    },
+    {
+        "name": "Bank Sampah Bersih makmur\n",
+        "latitude": -7.80852777777778,
+        "longitude": 110.372222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Keparakan Lor RT 33 RW 08 Mergangsan",
+        "pemimpin": "Suyatmi",
+        "no_sk": "-",
+        "tanggal_berdiri": "7 August 2013"
+    },
+    {
+        "name": "Bank Sampah Nggirli\n",
+        "latitude": -7.80802777777778,
+        "longitude": 110.372527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Keparakan Lor MG I/540 RT 27 RW 07 Mergangsan Yogyakarta",
+        "pemimpin": "Dra Henny Bidjaksani",
+        "no_sk": "17/KPTS/KEP/V/2022",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Artha Mulya\n",
+        "latitude": -7.81147222222222,
+        "longitude": 110.372972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Keparakan Lor RT 45 RW 10 Mergangsan",
+        "pemimpin": "Dwi Nur Widowati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Anggrek Barokah\n",
+        "latitude": -7.81302777777778,
+        "longitude": 110.372694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Keparakan Kidul MG 1/1088 RT 49 RW 11 Mergangsan",
+        "pemimpin": "Joko Triwahyudi",
+        "no_sk": "-",
+        "tanggal_berdiri": "11 November 2011"
+    },
+    {
+        "name": "Bank Sampah Sakura\n",
+        "latitude": -7.81194444444444,
+        "longitude": 110.373972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Keparakan Kidul Mg 1/1106 RT 54 RW 13 Mergangsan",
+        "pemimpin": "Dwi Indra Rusnantari",
+        "no_sk": "-",
+        "tanggal_berdiri": "14 Maret 2014"
+    },
+    {
+        "name": "Bank Sampah Code Asri\n",
+        "latitude": -7.80516666666667,
+        "longitude": 110.374666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Surokarsan RT 14 RW 04 Wirogunan Mergangsan",
+        "pemimpin": "Sri Hartati",
+        "no_sk": "01/KEP/VI/2013",
+        "tanggal_berdiri": "23 Juni 2013"
+    },
+    {
+        "name": "Bank Sampah Berkah 05\n",
+        "latitude": -7.80447222222222,
+        "longitude": 110.375,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai Rw 05 16/05 Wirogunan Mergangsan",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bledug Omah Gawe Bungah\n",
+        "latitude": -7.80708333333333,
+        "longitude": 110.377055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sumokarsan Mg II/479 RT 21 RW 06 Wirogunan Mergangsan",
+        "pemimpin": "Rismarini",
+        "no_sk": "36 tahun 2019",
+        "tanggal_berdiri": "10 Maret 2014"
+    },
+    {
+        "name": "Bank Sampah Wirorejo\n",
+        "latitude": -7.80411111111111,
+        "longitude": 110.377694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Wirogunan RT 32 RW 11 Mergangsan",
+        "pemimpin": "Sumini",
+        "no_sk": "-",
+        "tanggal_berdiri": "29 September 2015"
+    },
+    {
+        "name": "Bank Sampah Joyo Asri\n",
+        "latitude": -7.80586111111111,
+        "longitude": 110.378666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sentulrejo Mg II/660 RT 32 RW 10 Wirogunan Mergangsan",
+        "pemimpin": "Dewi Noviyanti",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Ikhlas\n",
+        "latitude": -7.80588888888889,
+        "longitude": 110.378833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Dipowinatan RT 38 RW 12 Wirogunan Mergangsan",
+        "pemimpin": "Titi Nusantari",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Maber 14\n",
+        "latitude": -7.80775,
+        "longitude": 110.375972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Margangsan Lor MG II/1097 RT45 RW 14 Wirogunan Mergangsan:",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Berkah Asri \n",
+        "latitude": -7.80913888888889,
+        "longitude": 110.376361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mergangsan Lor RT 51 RW 16 Wirogunan Mergangsan",
+        "pemimpin": "AM Tatik Candrawati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Mandiri 17\n",
+        "latitude": -7.80938888888889,
+        "longitude": 110.379277777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Nyutran Mg II/1435 RT 54 RW 17 Wirogunan Mergangsan",
+        "pemimpin": "Dalrini Sarjiati",
+        "no_sk": "01/KEP/I/2014",
+        "tanggal_berdiri": "26 Januari 2014"
+    },
+    {
+        "name": "Bank Sampah Anjani Asri\n",
+        "latitude": -7.80977777777778,
+        "longitude": 110.377611111111,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Nyutran RT 66 RW 21 Wirogunan Mergangsan",
+        "pemimpin": "Agung Ujito",
+        "no_sk": "-",
+        "tanggal_berdiri": "6 Oktober 2013"
+    },
+    {
+        "name": "Bank Sampah Brojo Mahardiko\n",
+        "latitude": -7.81108333333333,
+        "longitude": 110.376333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mergangsan Kidul, RT 69 RW 22",
+        "pemimpin": "Rr. V. Jenny Widiastuti",
+        "no_sk": "-",
+        "tanggal_berdiri": "21-08-2015"
+    },
+    {
+        "name": "Bank Sampah Sekawan\n",
+        "latitude": -7.81597222222222,
+        "longitude": 110.371361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Masjid Darussalam RW 4 Brontokusuman Mergangsan",
+        "pemimpin": "Tini Gunawan",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/2/2014"
+    },
+    {
+        "name": "Bank Sampah Dados Arto\n",
+        "latitude": -7.81608333333333,
+        "longitude": 110.372444444444,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Brontokusuman MG III / 217 RT 20 RW 06 Mergangsan",
+        "pemimpin": "Sri Martini",
+        "no_sk": "38 TAhun 2021",
+        "tanggal_berdiri": "6/23/2013"
+    },
+    {
+        "name": "Bank Sampah ERWE 07\n",
+        "latitude": -7.81880555555556,
+        "longitude": 110.37125,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Prawirotaman Mg3/559 RW 7 Brontokusuman Mergangsan",
+        "pemimpin": "Purwanti",
+        "no_sk": "",
+        "tanggal_berdiri": "1/30/2020"
+    },
+    {
+        "name": "Bank Sampah Murakapi\n",
+        "latitude": -7.82177777777778,
+        "longitude": 110.368833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Prawirotaman RT 35 RW 09 Brontokusuman Mergangsan",
+        "pemimpin": "Sujirah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Sabilla\n",
+        "latitude": -7.82230555555556,
+        "longitude": 110.371944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karangkajen MG 3/915 RT 23 RW 11 Brontokusuman, Mergangsan, Yogyakarta",
+        "pemimpin": "Ade Nurliani Ismadi",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Rizki Milli\n",
+        "latitude": -7.82213888888889,
+        "longitude": 110.370583333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 45 RW 12 Brontokusuman Mergangsan",
+        "pemimpin": "Siti  Rokhayati",
+        "no_sk": "007/KEP/BK/VIII/2019",
+        "tanggal_berdiri": "2019"
+    },
+    {
+        "name": "Bank Sampah Artho Kusumo\n",
+        "latitude": -7.82363888888889,
+        "longitude": 110.371111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karang kajen RT 49 RW 13 Brontokusuman Mergangsan",
+        "pemimpin": "Rokhayah Adiyati",
+        "no_sk": "032/KPTS/BK/I/2021",
+        "tanggal_berdiri": "2/23/2014"
+    },
+    {
+        "name": "Bank Sampah Kana Mandiri\n",
+        "latitude": -7.81822222222222,
+        "longitude": 110.374194444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Karanganyar RT 62 RW 17 Brontokusuman Mergangsan",
+        "pemimpin": "Sri Susilo wati Pangestuningsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/2/2013"
+    },
+    {
+        "name": "Bank Sampah Ngudi Arto\n",
+        "latitude": -7.81747222222222,
+        "longitude": 110.373805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karanganyar MG 3/1200 RT 64 RW 18 Brontokusuman Mergangsan",
+        "pemimpin": "Mursunarsih",
+        "no_sk": "003/KPTS/BK/I/TH/2021",
+        "tanggal_berdiri": "11/3/2013"
+    },
+    {
+        "name": "Bank Sampah Sampah Jadi Berkah\n",
+        "latitude": -7.81597222222222,
+        "longitude": 110.373388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 19 Brontokusuman Mergangsan",
+        "pemimpin": "A Muwarni Sarno",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah BSGH 23 \n",
+        "latitude": -7.82355555555556,
+        "longitude": 110.375083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 23 perumahan Green House Karangkajen Brontokusuman Yogyakarta",
+        "pemimpin": "Sarwidiandari, S.Sos.",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Gempita\n",
+        "latitude": -7.7986539,
+        "longitude": 110.3810334,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Ki Mangunsarkoro 50 RT 3 RW1 Baciro Gondokusuman",
+        "pemimpin": "Antonius Sukandri",
+        "no_sk": "15/KEP/X/BCR/2015",
+        "tanggal_berdiri": "1/10/2015"
+    },
+    {
+        "name": "Bank Sampah Kusuma Sari\n",
+        "latitude": -7.796348,
+        "longitude": 110.378437,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai Warga Mangkukusuman RT 4 RW 2 Kampung Mangkukusuman Baciro Gondokusuman",
+        "pemimpin": "B Sri Sumaryati.",
+        "no_sk": "04/KEP/BCR/lV/2015",
+        "tanggal_berdiri": "4/15/2022"
+    },
+    {
+        "name": "Bank Sampah Kusuma\n",
+        "latitude": -7.7963527,
+        "longitude": 110.3801057,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mangkukusuman RW 03 Baciro Gondokusuman",
+        "pemimpin": "Nugroho Triyasmantyo",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/20/2015"
+    },
+    {
+        "name": "Bank Sampah Cindelaras\n",
+        "latitude": -7.794498,
+        "longitude": 110.3795544,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Danukusuman RT 17 RW 5 Baciro Gondokusuman",
+        "pemimpin": "Triwarningsih",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/8/2014"
+    },
+    {
+        "name": "Bank Sampah Kusuma Jaya\n",
+        "latitude": -7.7933197,
+        "longitude": 110.3793564,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gg Sumarlan RT 20 RW 6 Baciro Gondokusuman",
+        "pemimpin": "Is Mulyani",
+        "no_sk": "12/KEP/VI/2014",
+        "tanggal_berdiri": "6/18/2014"
+    },
+    {
+        "name": "Bank Sampah Mawar Merah\n",
+        "latitude": -7.7913871,
+        "longitude": 110.3799057,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pengok Kidul GK 4/1103 RT 26 RW 07 Baciro Gondokusuman",
+        "pemimpin": "Jarwo Kuswanto",
+        "no_sk": "13/KEP/BCR/2015",
+        "tanggal_berdiri": "8/8/2013"
+    },
+    {
+        "name": "Bank Sampah Sodakoh Sampah Bakung\n",
+        "latitude": -7.791937796,
+        "longitude": 110.3813777,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bakung RT 29 RW 8 Baciro Gondokusuman",
+        "pemimpin": "Wicaksono NS",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/5/2018"
+    },
+    {
+        "name": "Bank Sampah Nastiti Mandiri\n",
+        "latitude": -7.789914,
+        "longitude": 110.380067,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 34 RW10 Baciro Gondokusuman",
+        "pemimpin": "Nurjanah",
+        "no_sk": "16/KEP/BCR/XI/2015",
+        "tanggal_berdiri": "6/3/2014"
+    },
+    {
+        "name": "Bank Sampah Mawar Basa\n",
+        "latitude": -7.792249,
+        "longitude": 110.384542,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl.Mawar 3 No 41 Baciro RT 39/RW 11 Gondokusuman",
+        "pemimpin": "Suhartono",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/18/2018"
+    },
+    {
+        "name": "Bank Sampah Sumber Arto\n",
+        "latitude": -7.793398,
+        "longitude": 110.3850048,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Baciro GK 4/ PR 11, RT 45 / RW 12 Gondokusuman",
+        "pemimpin": "Supiyah",
+        "no_sk": "07/KEP/BCR/IV/2015",
+        "tanggal_berdiri": "4/15/2015"
+    },
+    {
+        "name": "Bank Sampah Tri Daya\n",
+        "latitude": -7.792858706,
+        "longitude": 110.3846607,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl.Sanggrahan GK IV RW 13 Baciro Gondokusuman",
+        "pemimpin": "Sukmaningsih Ekaningtyas",
+        "no_sk": "004/KEP/BCR/I/2022",
+        "tanggal_berdiri": "1/2/2022"
+    },
+    {
+        "name": "Bank Sampah Perwira\n",
+        "latitude": -7.7927132,
+        "longitude": 110.3876822,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Genteng Gk 4 / 323 RT 51 RW 14 Baciro Gondokusuman",
+        "pemimpin": "Desita Suginem",
+        "no_sk": "20/KEP/BCR/X/2016",
+        "tanggal_berdiri": "1/5/2017"
+    },
+    {
+        "name": "Bank Sampah Mojo Indah\n",
+        "latitude": -7.791315,
+        "longitude": 110.386234,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Mojo gendeng GK 4/497 RT 60 RW 15 Baciro Gondokusuman",
+        "pemimpin": "Iyus Rusmiyati",
+        "no_sk": "08.2/KEP/BCR/III/2021",
+        "tanggal_berdiri": "3/2/2021"
+    },
+    {
+        "name": "Bank Sampah Ngudi Resik Noto Omah\n",
+        "latitude": -7.79105,
+        "longitude": 110.389458,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Wijaya no 493 RT 66 RW 17 Baciro Gondokusuman",
+        "pemimpin": "Ag. Suwarno",
+        "no_sk": "19/KEP/BCR/IX/2018",
+        "tanggal_berdiri": "9/18/2018"
+    },
+    {
+        "name": "Bank Sampah Cattleya\n",
+        "latitude": -7.7900209,
+        "longitude": 110.3923798,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gendeng GK IV/ 834, RT 81, RW 19 Baciro Gondokusuman",
+        "pemimpin": "Purwandari Retnowati",
+        "no_sk": "04/A/KEP/BCR/IV/2014",
+        "tanggal_berdiri": "4/21/2014"
+    },
+    {
+        "name": "Bank Sampah Ngudi Rejeki 2\n",
+        "latitude": -7.789231,
+        "longitude": 110.397423,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gendeng GK 4 975 RT 85 RW 20 Baciro Gondokusuman",
+        "pemimpin": "Nur usadaningsih",
+        "no_sk": "010/KEP/BCR/III/2021",
+        "tanggal_berdiri": "5/2/2015"
+    },
+    {
+        "name": "Bank Sampah Malati 21\n",
+        "latitude": -7.795781,
+        "longitude": 110.380981,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 21, Jl. Teratai Baciro RT 86 RW 21 Gondokusuman",
+        "pemimpin": "Carolina Sopacuaperu",
+        "no_sk": "17/KEP/BCR/IX/2017",
+        "tanggal_berdiri": "9/9/2017"
+    },
+    {
+        "name": "Bank Sampah Ngupoyo Arto\n",
+        "latitude": -7.79608333333333,
+        "longitude": 110.387083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sanggrahan UH 1/592 RT 05 RW 02 Semaki Umbulharjo",
+        "pemimpin": "HJ. Sudjirah Soedarsono",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "17 July 2017"
+    },
+    {
+        "name": "Bank Sampah Sumber hasil\n",
+        "latitude": -7.79447222222222,
+        "longitude": 110.387472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sanggrahan UH 1 /632 RT 7 RW 03 Semaki Umbulharjo",
+        "pemimpin": "Sri Rochani",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "2013"
+    },
+    {
+        "name": "Bank Sampah Catur Membangun\n",
+        "latitude": -7.79872222222222,
+        "longitude": 110.38575,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Semaki gede, RT 11 RW 04 Semaki Umbulharjo",
+        "pemimpin": "Sri Hartati",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "6 Desember 2018"
+    },
+    {
+        "name": "Bank Sampah Panca Lestari\n",
+        "latitude": -7.801,
+        "longitude": 110.385805555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Semaki Gede UH I/38 RT 15/RW 5 Semaki  Umbulharjo",
+        "pemimpin": "Sri Wahyuningsih",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "14 April 2019"
+    },
+    {
+        "name": "Bank Sampah Ayu\n",
+        "latitude": -7.80044444444444,
+        "longitude": 110.38675,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Semaki gede Uh1/185 RT 18/ RW 06 Umbulharjo",
+        "pemimpin": "Cherly merliana",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "13 Agustus 2017"
+    },
+    {
+        "name": "Bank Sampah Unggul\n",
+        "latitude": -7.80033333333333,
+        "longitude": 110.385861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Semaki gede UH 1/125 RT 22 RW 07 Umbulharjo",
+        "pemimpin": "Herningrum",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "2019"
+    },
+    {
+        "name": "Bank Sampah Mandala Asri\n",
+        "latitude": -7.79663888888889,
+        "longitude": 110.381694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Semaki Kulon UH 1/346 RT 29 RW 09 Umbulharjo",
+        "pemimpin": "Zamronah",
+        "no_sk": "01/SK/SMK/II/2019",
+        "tanggal_berdiri": "25 Februari 2019"
+    },
+    {
+        "name": "Bank Sampah Guyup Rukun Semaki\n",
+        "latitude": -7.79594444444444,
+        "longitude": 110.381472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Semaki Kulon UH 1/ 370 RT 32 RW 10 Umbulharjo",
+        "pemimpin": "TH Rammadani",
+        "no_sk": "01/SK/SMK/11/2019",
+        "tanggal_berdiri": "20 September 2018"
+    },
+    {
+        "name": "Bank Sampah Rilo Makarto\n",
+        "latitude": -7.79447222222222,
+        "longitude": 110.389194444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl. Timoho II No 27 RT 02 RW 01 Mujamuju Umbulharjo",
+        "pemimpin": "Yustina S",
+        "no_sk": "35 Tahun 2016 / 13 Sept 2016",
+        "tanggal_berdiri": "22 Juli 2013"
+    },
+    {
+        "name": "Bank Sampah Tanjung Asri Mujamuju\n",
+        "latitude": -7.79788888888889,
+        "longitude": 110.390055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Miurah RT 05 RW 02 Mujamuju Umbulharjo",
+        "pemimpin": "Rumiyati",
+        "no_sk": "-",
+        "tanggal_berdiri": "19 Juni 2021"
+    },
+    {
+        "name": "Bank Sampah Milkid\n",
+        "latitude": -7.80125,
+        "longitude": 110.388833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "liliran UH 2/47 08/03 Mujamuju Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bali Indah\n",
+        "latitude": -7.79608333333333,
+        "longitude": 110.395972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balirejo Uh 2/537 Yk 16/05 Mujamuju Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bersinar Mas\n",
+        "latitude": -7.7975,
+        "longitude": 110.394222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Blirejo RT 20 RW 06 Mujamuju Umbulharjo",
+        "pemimpin": "Jumaryanti",
+        "no_sk": "45/Tahun 2021",
+        "tanggal_berdiri": "19 November 2017"
+    },
+    {
+        "name": "Bank Sampah Melati Indah\n",
+        "latitude": -7.79963888888889,
+        "longitude": 110.393194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegal uh2 Rt 23 / 07 Mujamuju",
+        "pemimpin": "Zaìtun",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bersih Indah",
+        "latitude": -7.79983333333333,
+        "longitude": 110.397444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sidobali UH II/396 RT 26 RW 08 Mujamuju Umbulharjo",
+        "pemimpin": "Sunarsih",
+        "no_sk": "NO 23 tahun 2018",
+        "tanggal_berdiri": "6 Mei 2016"
+    },
+    {
+        "name": "Bank Sampah Lestari 10 Mujamuju \n",
+        "latitude": -7.80144444444444,
+        "longitude": 110.392888888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "RT 33 RW 10 Mujamuju Umbulharjo",
+        "pemimpin": "Wasitati",
+        "no_sk": "09 November 2018",
+        "tanggal_berdiri": "9 September 2016"
+    },
+    {
+        "name": "Bank Sampah Masdarling\n",
+        "latitude": -7.80305555555555,
+        "longitude": 110.392472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Muja Muju UH 2/717 RT 41 RW 11 Umbulharjo",
+        "pemimpin": "Sri Sumaryanti",
+        "no_sk": "14 Tahun 2017",
+        "tanggal_berdiri": "17 Juni 2014"
+    },
+    {
+        "name": "Bank Sampah Glagah Wangi",
+        "latitude": -7.80375,
+        "longitude": 110.387472222222,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Glagah UH 4/114",
+        "pemimpin": "Subarjo",
+        "no_sk": "03/KPTS/2019",
+        "tanggal_berdiri": "2014"
+    },
+    {
+        "name": "Bank Sampah Sarah Murakabi\n",
+        "latitude": -7.80727777777778,
+        "longitude": 110.39425,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Veteran 54 RT 043 RW 012 Mujamuju Umbulharjo",
+        "pemimpin": "St. Hanifah",
+        "no_sk": "-",
+        "tanggal_berdiri": "22 Juni 2013"
+    },
+    {
+        "name": "Bank Sampah Sinar Lestari",
+        "latitude": -7.82330555555556,
+        "longitude": 110.385444444444,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Jl. Sidikan no : 70 RT 34 RW 09 Kampung Sorogenen",
+        "pemimpin": "Sri Ita mulatsih",
+        "no_sk": "48 tahun 2021",
+        "tanggal_berdiri": "26 November 2013"
+    },
+    {
+        "name": "Bank Sampah Glagah Wangi\n",
+        "latitude": -7.80375,
+        "longitude": 110.387472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Glagah UH 4/114 Warungboto Umbulharjo",
+        "pemimpin": "Subarjo",
+        "no_sk": "03/KPTS/2019. tgl 22 Feb 2022",
+        "tanggal_berdiri": "2014"
+    },
+    {
+        "name": "Bank Sampah Pancasari\n",
+        "latitude": -7.80475,
+        "longitude": 110.387944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW. 02 Glagah Warungboto Umbulharjo",
+        "pemimpin": "Dwi Handayani",
+        "no_sk": "17/KPTS/WRBT/2022, 9 Mei 2022",
+        "tanggal_berdiri": "16 Februari 2014"
+    },
+    {
+        "name": "Bank Sampah Sejahtera 1\n",
+        "latitude": -7.80333333333333,
+        "longitude": 110.389138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl.Glagahsari No.29 Warungboto Umbulharjo",
+        "pemimpin": "Sabarisman",
+        "no_sk": "18/KPTS/WRBT/2022, 9 mei 2022",
+        "tanggal_berdiri": "2016"
+    },
+    {
+        "name": "Bank Sampah Pandega\n",
+        "latitude": -7.80622222222222,
+        "longitude": 110.389361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Janturan UH 4 /408 RT.16 RW.04 Warungboto Umbulharjo",
+        "pemimpin": "Umardani",
+        "no_sk": "19/KPTS/WRBT/2022, 9 mei 2022",
+        "tanggal_berdiri": "18 Juni 2013"
+    },
+    {
+        "name": "Bank Sampah Jarik - Lurik\n",
+        "latitude": -7.80677777777778,
+        "longitude": 110.390666666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Janturan UH 4/501A RT.19 RW.04",
+        "pemimpin": "Aman Yuriadijaya",
+        "no_sk": "07/KPTS/2019",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Lumbung Sari\n",
+        "latitude": -7.80738888888889,
+        "longitude": 110.389333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 05 Glagahsari",
+        "pemimpin": "Poni Astuti",
+        "no_sk": "08/KPTS/2019",
+        "tanggal_berdiri": "November 2017"
+    },
+    {
+        "name": "Bank Sampah Gemah Ripah\n",
+        "latitude": -7.81144444444444,
+        "longitude": 110.38925,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tegal Catak UH 4/678 RT 26 RW 06",
+        "pemimpin": "Mucharom",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Artomoro Warungboto\n",
+        "latitude": -7.80913888888889,
+        "longitude": 110.394138888889,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Masjid Mabta RT 30 RW 07 Warungboto Umbulharjo",
+        "pemimpin": "Setiati",
+        "no_sk": "22/KPTS/WRBT/2022, 9 Mei 2022",
+        "tanggal_berdiri": "2 Maret 2014"
+    },
+    {
+        "name": "Bank Sampah Amanah\n",
+        "latitude": -7.80947222222222,
+        "longitude": 110.392416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Warungboto UH 4/786 RT 29 RW 07 Umbulharjo",
+        "pemimpin": "Siti Asiah Anis",
+        "no_sk": "21/KPTS/WRBT/2022",
+        "tanggal_berdiri": "30 Januari 2014"
+    },
+    {
+        "name": "Bank Sampah Lobak\n",
+        "latitude": -7.81033333333333,
+        "longitude": 110.390694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Warungnoto UH 4/974",
+        "pemimpin": "Siti Aslama",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah WB 9\n",
+        "latitude": -7.81380555555556,
+        "longitude": 110.392083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl.Veteran UH 4/115 Warungboto Umbulharjo",
+        "pemimpin": "Dwi Wahyuni",
+        "no_sk": "24/KPTS/WRBT/2022",
+        "tanggal_berdiri": "8 Februari 2014"
+    },
+    {
+        "name": "Bank Sampah Mawar Pandeyan\n",
+        "latitude": -7.81230555555556,
+        "longitude": 110.382638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Golo gg Mawar RW 2 Pandeyan Umbulharjo Yogyakarta",
+        "pemimpin": "Fitri Kurniandari",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/17/2012"
+    },
+    {
+        "name": "Bank Sampah Menur\n",
+        "latitude": -7.81552777777778,
+        "longitude": 110.384916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gang Janur Kuning RT 14/RW 03 Pandeyan Umbulharjo",
+        "pemimpin": "Hartiyah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Jogo Asri",
+        "latitude": -7.7954837,
+        "longitude": 110.361625,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jogonegaran RW 14 Sosromenduran Gedongtengen",
+        "pemimpin": "Anna Marciana",
+        "no_sk": "17/KPTS/2031",
+        "tanggal_berdiri": "21 Oktober 2013"
+    },
+    {
+        "name": "Bank Sampah Winongo 5",
+        "latitude": -7.78938888888889,
+        "longitude": 110.356527777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jlagran RT 05 RW 01 Pringgokusuman Gedongtengen",
+        "pemimpin": "Purwaningsih",
+        "no_sk": "014/KPTS/TAHUN 2020",
+        "tanggal_berdiri": "07/09/2019"
+    },
+    {
+        "name": "Bank Sampah Tangan Uthik",
+        "latitude": -7.80608333333333,
+        "longitude": 110.358444444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Kadipaten kulonkp1/241 RT 15 RW 04 Kadipaten Kraton",
+        "pemimpin": "Sukarsih",
+        "no_sk": "01/KEP/2016",
+        "tanggal_berdiri": "12/04/2010"
+    },
+    {
+        "name": "Bank Sampah Rezeki Uwuh\n",
+        "latitude": -7.815,
+        "longitude": 110.378222222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Balai RW Ngelak Lor RT 06 RW 02",
+        "pemimpin": "Murtini",
+        "no_sk": "41 tahun 2021",
+        "tanggal_berdiri": "2014"
+    },
+    {
+        "name": "Bank Sampah Berkah Mandiri\n",
+        "latitude": -7.817,
+        "longitude": 110.379027777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Tungkak 6/784 RT 10 RW 03 Sorosutan Umbulharjo",
+        "pemimpin": "Widiyanti",
+        "no_sk": "42 tahun 2021",
+        "tanggal_berdiri": "15 MeI 2015"
+    },
+    {
+        "name": "Bank Sampah Berkah Abadi\n",
+        "latitude": -7.82938888888889,
+        "longitude": 110.385333333333,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Pos Rondan RW 01 RT 01 Sorosutan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Ngudi Rejeki Sorosutan\n",
+        "latitude": -7.81736111111111,
+        "longitude": 110.378444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Sorosutan No 71 04/04  Sorosutan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Tresno Tuhu Tentrem\n",
+        "latitude": -7.82097222222222,
+        "longitude": 110.378583333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sorosutan RT 18 RW 05 Umbulharjo",
+        "pemimpin": "Rumiyati",
+        "no_sk": "44 tahun 2021",
+        "tanggal_berdiri": "12 Desember 2013"
+    },
+    {
+        "name": "Bank Sampah Rezeki Enggal\n",
+        "latitude": -7.82338888888889,
+        "longitude": 110.379361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Garuda RT 20 RW 06 Sorosutan Umbulharjo",
+        "pemimpin": "Yeti Sulistyowati",
+        "no_sk": "45/KEP/2021",
+        "tanggal_berdiri": "15 November 2021"
+    },
+    {
+        "name": "Bank Sampah Resik Sorosutan\n",
+        "latitude": -7.82208333333333,
+        "longitude": 110.381055555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Sidokabul RT 25 RW 07 Sorosutan Umbulharjo",
+        "pemimpin": "Agus Swarti",
+        "no_sk": "46 tahun 2021",
+        "tanggal_berdiri": "8 Juli 2012"
+    },
+    {
+        "name": "Bank Sampah Matahari\n",
+        "latitude": -7.81969444444444,
+        "longitude": 110.380444444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Nalen UH 6/192 RT 36 RW 15 Sorosutan Umbulharjo Yogyakarta 55162",
+        "pemimpin": "Nanik Minarni",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Lestari 14",
+        "latitude": -7.82791666666667,
+        "longitude": 110.378111111111,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "RT 53 RW 14 Sorosutan, Umbulharjo, Yogyakarta",
+        "pemimpin": "Siti Handayani",
+        "no_sk": "53 tahun 2021",
+        "tanggal_berdiri": "1 December 2013"
+    },
+    {
+        "name": "Bank Sampah Seruni",
+        "latitude": -7.82366666666667,
+        "longitude": 110.385333333333,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Tegalsari UH/6 No.112A RT 37 RW 15",
+        "pemimpin": "Dwi Sudaryati",
+        "no_sk": "54/KEP/SS/II/2019",
+        "tanggal_berdiri": "12 December 2013"
+    },
+    {
+        "name": "Bank Sampah Barokah Sorosutan",
+        "latitude": -7.82947222222222,
+        "longitude": 110.385416666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "RT 44/ RW 11 Sorosutan Umbulharjo Yogyakarta",
+        "pemimpin": "Umi Sarifah",
+        "no_sk": "-",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Uwuh Rejo",
+        "latitude": -7.82455555555556,
+        "longitude": 110.383472222222,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Nalen UH 6/192 RT 36 RW 15 Sorosutan Umbulharjo Yogyakarta 55162",
+        "pemimpin": "Nanik Minarni",
+        "no_sk": "-",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Lavender",
+        "latitude": -7.82375,
+        "longitude": 110.375666666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Sorosutan RT 70/RW 18",
+        "pemimpin": "Hj.Praptini",
+        "no_sk": "58 tahun 2021",
+        "tanggal_berdiri": "29 Januari 2016"
+    },
+    {
+        "name": "Bank Sampah Restu Ibu",
+        "latitude": -7.80416666666667,
+        "longitude": 110.401,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "GedongKuning Gg.Ganesha RT 05 RW 02 Rejowinangun Kotagede",
+        "pemimpin": "Dorrys Kumalasari",
+        "no_sk": "15/KTPS/RJW/2019",
+        "tanggal_berdiri": "02/07/2013"
+    },
+    {
+        "name": "Bank Sampah Sidodadi\n",
+        "latitude": -7.80461111111111,
+        "longitude": 110.399805555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Gedongkuning RT 11/ RW 04",
+        "pemimpin": "Endang Sarmini Spd",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "22/12/2013"
+    },
+    {
+        "name": "Bank Sampah Sapta Cemerlang\n",
+        "latitude": -7.80938888888889,
+        "longitude": 110.395805555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Nogobondo no 1 RT 21/ RW 07",
+        "pemimpin": "Harwidyastuti",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "01/06/2015"
+    },
+    {
+        "name": "Bank Sampah Semar 37\n",
+        "latitude": -7.814,
+        "longitude": 110.399833333333,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Pilahan RT 37 / RW 12 Rejowinangun Kotagede Yogyakarta",
+        "pemimpin": "Enti Mardianti",
+        "no_sk": "01/KPTS/2017",
+        "tanggal_berdiri": "05/01/2017"
+    },
+    {
+        "name": "Bank Sampah Migunani 1\n",
+        "latitude": -7.80441666666667,
+        "longitude": 110.384944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tahunan uh3/54 RT 02 RW 01 Umbulharjo",
+        "pemimpin": "Siti Yumainah",
+        "no_sk": "052/KPTS/THN/V/2022",
+        "tanggal_berdiri": "25 September 2014"
+    },
+    {
+        "name": "Bank Sampah Khanthil\n",
+        "latitude": -7.827,
+        "longitude": 110.397527777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Trunojayan utara kg 2/883.RT.48/RW10",
+        "pemimpin": "Djimzanah",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/06/2011"
+    },
+    {
+        "name": "Bank Sampah Migunani 2\n",
+        "latitude": -7.80241666666667,
+        "longitude": 110.384694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tahunan Uh 3/14 06/01 Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Hidayah\n",
+        "latitude": -7.82355555555556,
+        "longitude": 110.391166666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Tegalgendu.RT 50/ RW 11 Prenggan Kotagede Yogyakarta",
+        "pemimpin": "Ullyana Umar",
+        "no_sk": "-",
+        "tanggal_berdiri": "09/11/2016"
+    },
+    {
+        "name": "Bank Sampah Srikandi Purbayan\n",
+        "latitude": -7.83094444444444,
+        "longitude": 110.400944444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Selokraman RT 48 RW 11 Purbayan Kotagede Yogyakarta",
+        "pemimpin": "Sitaresmi Kusumastuti",
+        "no_sk": "41/KPTS/PBY/2021",
+        "tanggal_berdiri": "01/07/2014"
+    },
+    {
+        "name": "Bank Sampah Kemuning Bersinar\n",
+        "latitude": -7.80594444444444,
+        "longitude": 110.384694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tahunan Uh III/199 RT 10 RW 02 Umbulharjo",
+        "pemimpin": "Siti Darmiyah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Bakti Mandiri\n",
+        "latitude": -7.80458333333333,
+        "longitude": 110.384666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Garuda RW 02 RT 09 No 174 09/02",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Rukun Abadi\n",
+        "latitude": -7.80255555555556,
+        "longitude": 110.385972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tahunan UH 3/212 A Umbulharjo Yogyakarta",
+        "pemimpin": "Eny Sulistyawati",
+        "no_sk": "10 August 2014",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Mawar Tahunan\n",
+        "latitude": -7.80475,
+        "longitude": 110.382916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tahunan Uh 3 11/03 Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Sido maju\n",
+        "latitude": -7.80577777777778,
+        "longitude": 110.3835,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Celeban UH 3/371 RT 16 RW 04 Tahunan Umbulharjo Yogyakarta",
+        "pemimpin": "Sujarwati",
+        "no_sk": "055/KPTS/THN/V/2022",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah Apel 5",
+        "latitude": -7.80722222222222,
+        "longitude": 110.381777777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Rumah paud RT 19 RW 05 Tahunan Umbulharjo Yogyakarta",
+        "pemimpin": "Salim",
+        "no_sk": "-",
+        "tanggal_berdiri": "15 July 2018"
+    },
+    {
+        "name": "Bank Sampah Mandiri 06\n",
+        "latitude": -7.81052777777778,
+        "longitude": 110.38375,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl. Soga 26-A RT 25 RW 06 Tahunan Umbulharjo",
+        "pemimpin": "Purwanita. Sp",
+        "no_sk": "-",
+        "tanggal_berdiri": "14 Januari 2014"
+    },
+    {
+        "name": "Bank Sampah CB Resik\n",
+        "latitude": -7.80475,
+        "longitude": 110.383055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Celeban baru UH 7/768 RT 30 RW 07 Tahunan Umbulharjo",
+        "pemimpin": "Pudji Astuti",
+        "no_sk": "058/KPTS/THN/V/2022",
+        "tanggal_berdiri": "17 Desember 2013"
+    },
+    {
+        "name": "Bank Sampah Barokah 7\n",
+        "latitude": -7.81005555555556,
+        "longitude": 110.385777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Masjid barokah RT 48 RW 07 Tahunan Umbulharjo",
+        "pemimpin": "Puji Rahayu",
+        "no_sk": "059/KPTS/THN/2022",
+        "tanggal_berdiri": "Januari 2015"
+    },
+    {
+        "name": "Bank Sampah Aji Barang\n",
+        "latitude": -7.80905555555556,
+        "longitude": 110.383305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Celeban UH 3/ RW 08",
+        "pemimpin": "Titik Nurwenolah",
+        "no_sk": "-",
+        "tanggal_berdiri": "October 2015"
+    },
+    {
+        "name": "Bank Sampah Sumber Rejeki\n",
+        "latitude": -7.811,
+        "longitude": 110.381861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Batikan Baru UH 3/831RT 39 RW 09 Tahunan Umbulharjo",
+        "pemimpin": "M. Mardiningsih",
+        "no_sk": "061/KPTS/THN/V/2022",
+        "tanggal_berdiri": "14 April 2014"
+    },
+    {
+        "name": "Bank Sampah Tempel Makmur\n",
+        "latitude": -7.80586111111111,
+        "longitude": 110.379972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tempel Wirogunan UH 3/876 Tahunan Umbulharjo",
+        "pemimpin": "Estri Utami",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Nadiva Sejahtera\n",
+        "latitude": -7.80713888888889,
+        "longitude": 110.381694444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Batikan Uh 3/698 37/12 Tahunan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Mandiri Rejowinangun ",
+        "latitude": -7.803,
+        "longitude": 110.400111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedongkuning RT 01/ RW 01 Rejowinangun Kotagede",
+        "pemimpin": "Suharti",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "1/15/2015"
+    },
+    {
+        "name": "Bank Sampah Semangat Sejahtera\n",
+        "latitude": -7.80491666666667,
+        "longitude": 110.400222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedingkuning RT 10/ RW 03 Rejowinangun Kotagede",
+        "pemimpin": "Mulatsih wulandari",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "5/1/2015"
+    },
+    {
+        "name": "Bank Sampah Sidodadi 4\n",
+        "latitude": -7.80461111111111,
+        "longitude": 110.399805555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Gedongkuning RT 11/ RW 04 Rejowinangun Kotagede",
+        "pemimpin": "Endang Sarmini Spd",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "12/22/2013"
+    },
+    {
+        "name": "Bank Sampah Berkah 5\n",
+        "latitude": -7.80827777777778,
+        "longitude": 110.400194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karangsari RT 46/ RW 05 Rejowinangun Kotagede",
+        "pemimpin": "Erlina Dyah",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/12/2015"
+    },
+    {
+        "name": "Bank Sampah Murakapi\n",
+        "latitude": -7.80972222222222,
+        "longitude": 110.398333333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Rejowinangun RT 20/ RW 06 Kotagede",
+        "pemimpin": "Sri Maryati",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "6/16/2014"
+    },
+    {
+        "name": "Bank Sampah Sapta Cemerlang\n",
+        "latitude": -7.80938888888889,
+        "longitude": 110.395805555556,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Nogobondo no 1 RT 21/ RW 07 Rejowinangun Kotagede",
+        "pemimpin": "Harwidyastuti",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "6/1/2015"
+    },
+    {
+        "name": "Bank Sampah Migunani 8 Rejowinangun\n",
+        "latitude": -7.81030555555555,
+        "longitude": 110.396638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Rejowinangun RT 25/ RW 08 Kotagede",
+        "pemimpin": "Ermi Handayani",
+        "no_sk": "15/KPTS/RJW/2019",
+        "tanggal_berdiri": "5/1/2014"
+    },
+    {
+        "name": "Bank Sampah Sejahtera Mandiri\n",
+        "latitude": -7.81075,
+        "longitude": 110.396833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Rejowinangun RT 28/ RW 09 Kotagede",
+        "pemimpin": "Suwarni",
+        "no_sk": "15/ KPTS/RJW/2019",
+        "tanggal_berdiri": "6/1/2013"
+    },
+    {
+        "name": "Bank Sampah Palgasta\n",
+        "latitude": -7.81402777777778,
+        "longitude": 110.395944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Peleman RT 31/ RW 10 Rejowinangun",
+        "pemimpin": "Wiji Widadi",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/15/2015"
+    },
+    {
+        "name": "Bank Sampah Sido Luhur 11\n",
+        "latitude": -7.81375,
+        "longitude": 110.40075,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pilagan Permai RT 36/ RW 11 Rejowinangun Kotagede",
+        "pemimpin": "Sunarti Sutopo",
+        "no_sk": "15/ KPTS/RJW/2019",
+        "tanggal_berdiri": "-"
+    },
+    {
+        "name": "Bank Sampah  Semar 37\n",
+        "latitude": -7.814,
+        "longitude": 110.399833333333,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Pilahan RT 37 / RW 12 Rejowinangun Kotagede",
+        "pemimpin": "Enti Mardianti",
+        "no_sk": "01/KPTS/2017",
+        "tanggal_berdiri": "1/5/2017"
+    },
+    {
+        "name": "Bank Sampah Pilahan Jaya\n",
+        "latitude": -7.81752777777778,
+        "longitude": 110.400138888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pilahan RT 41/ RW 13",
+        "pemimpin": "Etik Sumaryati",
+        "no_sk": "15/ KPTS/RJW/2019",
+        "tanggal_berdiri": "1/2/2014"
+    },
+    {
+        "name": "Bank Sampah Asoka\n",
+        "latitude": -7.81775,
+        "longitude": 110.395861111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Depokan RT.8/RW 2 Prenggan Kotagede",
+        "pemimpin": "Supantinah",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/26/2010"
+    },
+    {
+        "name": "Bank Sampah Barokah 5 Prenggan\n",
+        "latitude": -7.82203467018353,
+        "longitude": 110.396427046568,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Karang RT. 23/ RW. 05 Prenggan Kotagede",
+        "pemimpin": "Mustyawati",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/13/2018"
+    },
+    {
+        "name": "Bank Sampah Guyup Rukun 6\n",
+        "latitude": -7.82555555555555,
+        "longitude": 110.3975,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Prenggan selatan RT 28 / RW 6 Kotagede",
+        "pemimpin": "Khusni Nuryanti",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/5/2015"
+    },
+    {
+        "name": "Bank Sampah Mondoroko\n",
+        "latitude": -7.82677777777778,
+        "longitude": 110.396,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Darakan Timur RT 33 / RW 7 Prenggan Kotagede",
+        "pemimpin": "Rubilah",
+        "no_sk": "19/kep/VI/2019",
+        "tanggal_berdiri": "1/29/2015"
+    },
+    {
+        "name": "Bank Sampah Tanjung 8\n",
+        "latitude": -7.82269444444444,
+        "longitude": 110.399777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tinalan RT 17 / RW 12 Prenggan Kotagede",
+        "pemimpin": "Sri Suharmi",
+        "no_sk": "-",
+        "tanggal_berdiri": "1/13/2018"
+    },
+    {
+        "name": "Bank Sampah Taspen \n",
+        "latitude": -7.824864099038,
+        "longitude": 110.39949058721,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Prenggan RW. 09 Kotagede",
+        "pemimpin": "Langgeng Prasojo",
+        "no_sk": "-",
+        "tanggal_berdiri": "9/17/2018"
+    },
+    {
+        "name": "Bank Sampah Khanthil\n",
+        "latitude": -7.827,
+        "longitude": 110.397527777778,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Trunojayan utara kg 2/883.RT.48/RW10 Prenggan Kotagede",
+        "pemimpin": "Djimzanah",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/12/2011"
+    },
+    {
+        "name": "Bank Sampah Hidayah 11\n",
+        "latitude": -7.82355555555556,
+        "longitude": 110.391166666667,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Tegalgendu.RT 50/ RW 11 Prenggan Kotagede",
+        "pemimpin": "Ullyana Umar",
+        "no_sk": "",
+        "tanggal_berdiri": "11/9/2016"
+    },
+    {
+        "name": "Bank Sampah Tunas Melati\n",
+        "latitude": -7.82113888888889,
+        "longitude": 110.399,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Tinalah RT 17 RW 12 Prenggan Kotagede",
+        "pemimpin": "Sri Suharmi",
+        "no_sk": "-",
+        "tanggal_berdiri": "10/15/2015"
+    },
+    {
+        "name": "Bank Sampah Sami Karep\n",
+        "latitude": -7.8251140286086,
+        "longitude": 110.39361295955,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ndarakan Barat RT. 57 / RW. 13  Prenggan Kotagede",
+        "pemimpin": "Agus Widodo",
+        "no_sk": "-",
+        "tanggal_berdiri": "4/10/2015"
+    },
+    {
+        "name": "Bank Sampah Ngudi Resik 1 Purbayan\n",
+        "latitude": -7.82047222222222,
+        "longitude": 110.401055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedongan RT 03 RW 01",
+        "pemimpin": "Indah Perwani",
+        "no_sk": "43/KPTS/PBY/2021",
+        "tanggal_berdiri": "8/24/2015"
+    },
+    {
+        "name": "Bank Sampah Berseri 1 Purbayan\n",
+        "latitude": -7.81977777777778,
+        "longitude": 110.401361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedongan KG III RT 01 RW 01 Purbayan Kotagede Yogyakarta",
+        "pemimpin": "Fitrianingsih",
+        "no_sk": "41/KPTS/PBY/2021",
+        "tanggal_berdiri": "9/20/2015"
+    },
+    {
+        "name": "Bank Sampah Rejeki Nomplok\n",
+        "latitude": -7.82452777777778,
+        "longitude": 110.401777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gedongan RT O5 RW 02 Purbayan Kotagede.",
+        "pemimpin": "Sri Widiati",
+        "no_sk": "21/ KPTS/ PBY/2019",
+        "tanggal_berdiri": "12/18/2012"
+    },
+    {
+        "name": "Bank Sampah Gedongan Berseri\n",
+        "latitude": -7.82241666666667,
+        "longitude": 110.400972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT.06 / RW.03 Purbayan Kotagede",
+        "pemimpin": "Anjar Pertiwi",
+        "no_sk": "22/KPTS/PBY/2017",
+        "tanggal_berdiri": "5/13/2017"
+    },
+    {
+        "name": "Bank Sampah Melati 12\n",
+        "latitude": -7.82341666666667,
+        "longitude": 110.404388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kembang Basen RT 12 RW 04  Purbayan Kotagede",
+        "pemimpin": "Ike yulianti",
+        "no_sk": "-",
+        "tanggal_berdiri": "6/21/2015"
+    },
+    {
+        "name": "Bank Sampah Barkas 15\n",
+        "latitude": -7.82438888888889,
+        "longitude": 110.400416666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Basen RT 15 RW 04 Purbayan Kotagede",
+        "pemimpin": "Yusri Ilyas",
+        "no_sk": "83/KPTS/PBY/2021",
+        "tanggal_berdiri": "3/15/2015"
+    },
+    {
+        "name": "Bank Sampah Kembang Basen\n",
+        "latitude": -7.82438888888889,
+        "longitude": 110.4005,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 014 RW 04  Purbayan Kotagede",
+        "pemimpin": "Anyk Wuryani",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/15/2015"
+    },
+    {
+        "name": "Bank Sampah Kapulogo 27\n",
+        "latitude": -7.83130555555556,
+        "longitude": 110.402305555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumen RT 27 / RW 06 Purbayan Kotagede",
+        "pemimpin": "Nana Martiana",
+        "no_sk": "86/KPTS/PBY/2021",
+        "tanggal_berdiri": "5/21/2017"
+    },
+    {
+        "name": "Bank Sampah Kapulogo 23",
+        "latitude": -7.831,
+        "longitude": 110.402555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumen RT 23 RW 06 Purbayan",
+        "pemimpin": "Sri Hastuti",
+        "no_sk": "84/KPTS/PBY/2021",
+        "tanggal_berdiri": "2/5/2017"
+    },
+    {
+        "name": "Bank Sampah Kapulogo 24\n",
+        "latitude": -7.83094444444444,
+        "longitude": 110.402444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 24 RW 06 Purbayan Kotagede",
+        "pemimpin": "Ida Solichati",
+        "no_sk": "44/KPTS/PBY/2021",
+        "tanggal_berdiri": "5/21/2018"
+    },
+    {
+        "name": "Bank Sampah Kapulogo 25\n",
+        "latitude": -7.83116666666667,
+        "longitude": 110.402444444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumen RT 25 RW 06 Purbayan",
+        "pemimpin": "Rusmiyati",
+        "no_sk": "85/KPTS/PBY/2021",
+        "tanggal_berdiri": "1/1/2017"
+    },
+    {
+        "name": "Bank Sampah Kapulogo 26\n",
+        "latitude": -7.83122222222222,
+        "longitude": 110.402222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Bumen RT 26 RW 06.",
+        "pemimpin": "Sri Ngudi Mulyati",
+        "no_sk": "40/KPTS/PBY/2021",
+        "tanggal_berdiri": "4/1/2017"
+    },
+    {
+        "name": "Bank Sampah Flamboyan 7\n",
+        "latitude": -7.82794444444444,
+        "longitude": 110.40075,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 07 Dolahan RT 30 RW 07 Purbayan Kotagede Yogyakarta",
+        "pemimpin": "Marshodik Basuki",
+        "no_sk": "14/KPTS/PBY/2022",
+        "tanggal_berdiri": "5/8/2017"
+    },
+    {
+        "name": "Bank Sampah Gemah Ripah\n",
+        "latitude": -7.82705555555555,
+        "longitude": 110.401638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kembang Basen RT 13/RW 04",
+        "pemimpin": "Nanik Sulastri",
+        "no_sk": "18/kpts/pby/2017",
+        "tanggal_berdiri": "8/12/2015"
+    },
+    {
+        "name": "Bank Sampah Srikandi 11 Purbayan\n",
+        "latitude": -7.83094444444444,
+        "longitude": 110.400944444444,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Selokraman RT 48 RW 11 Purbayan Kotagede",
+        "pemimpin": "Sitaresmi Kusumastuti",
+        "no_sk": "41/KPTS/PBY/2021",
+        "tanggal_berdiri": "7/1/2014"
+    },
+    {
+        "name": "Bank Sampah Sumber Rejeki 12 Purbayan ",
+        "latitude": -7.82863888888889,
+        "longitude": 110.404111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Purbayan RT 50 RW 12 Kotagede",
+        "pemimpin": "Suparyati",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/23/2019"
+    },
+    {
+        "name": "Bank Sampah Barokah 14\n",
+        "latitude": -7.83258333333333,
+        "longitude": 110.402972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Purbayan KG III/1285A RT 58 RW 14",
+        "pemimpin": "Retno widiastuti",
+        "no_sk": "I.A/KPTS/PBY/II/2018",
+        "tanggal_berdiri": "9/21/2018"
+    },
+    {
+        "name": "Bank Sampah Dahlia\n",
+        "latitude": -7.82288888888889,
+        "longitude": 110.402888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Basen RT 10 RW 04  Purbayan Kotagede",
+        "pemimpin": "Retno widiastuti",
+        "no_sk": "I.A/KPTS/PBY/II/2018",
+        "tanggal_berdiri": "9/21/2018"
+    },
+    {
+        "name": "Bank Sampah Barokah 16\n",
+        "latitude": -7.83038888888889,
+        "longitude": 110.402611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Basen RT 016 RW 04 Purbayan Kotagede",
+        "pemimpin": "Rini Hartini",
+        "no_sk": "88/KPTS/PBY/2021",
+        "tanggal_berdiri": "8/12/2015"
+    },
+    {
+        "name": "Bank Sampah Sinar Lestari\n",
+        "latitude": -7.82305555555556,
+        "longitude": 110.385388888889,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Jl. Sidikan no : 70 RT 34 RW 09 Kampung Sorogenen Sorosutan Umbulharjo",
+        "pemimpin": "Sri Ita Mulatsih Almarhum",
+        "no_sk": "48 tahun 2021",
+        "tanggal_berdiri": "26 November 2013"
+    },
+    {
+        "name": "Bank Sampah Rosok Resik\n",
+        "latitude": -7.82652777777778,
+        "longitude": 110.383361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Nitikan Uh 6/368,RT 39/RW 10 Sorosutan Yogyakarta",
+        "pemimpin": "Windarsiniwati",
+        "no_sk": "49 th 2021/ 20 oktober 2021",
+        "tanggal_berdiri": "15 Maret 2021"
+    },
+    {
+        "name": "Bank Sampah Paten Asri\n",
+        "latitude": -7.82816666666667,
+        "longitude": 110.382472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Nitikan Vl/ 510, RT 47/RW 12 Sorosutan Umbulharjo",
+        "pemimpin": "Nur Hadiyah",
+        "no_sk": "51 tahun 2021",
+        "tanggal_berdiri": "29 Januari 2022"
+    },
+    {
+        "name": "Bank Sampah Kampung Lestari\n",
+        "latitude": -7.82755555555556,
+        "longitude": 110.3845,
+        "kategori_icon": "Bank Sampah Inovatif (Ungu)",
+        "alamat": "Jl Kaper Nitikan uh 6/304 RT 50/RW 13, Sorosutan Umbulharjo",
+        "pemimpin": "Hartin Suwartiningsih",
+        "no_sk": "54 tahun 2021",
+        "tanggal_berdiri": "13 Juni 2012"
+    },
+    {
+        "name": "Bank Sampah Sri Rejeki 16\n",
+        "latitude": -7.819,
+        "longitude": 110.375666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Lowanu NO 40B RT 61 RW 16",
+        "pemimpin": "Sukinah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah BWS Mandiri\n",
+        "latitude": -7.82613888888889,
+        "longitude": 110.375805555556,
+        "kategori_icon": "Bank Sampah Pembina (Biru)",
+        "alamat": "Perum Pemda Wirosaban Barat RT 58 RW 17 Sorosutan Umbulharjo",
+        "pemimpin": "Pujantiningrum",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 01\n",
+        "latitude": -7.82211111111111,
+        "longitude": 110.389083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Giwangan 02/01 Umbulharjo",
+        "pemimpin": "Lilis Sumarni",
+        "no_sk": "20/KEP/2015",
+        "tanggal_berdiri": "06 Juni 2016"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 02\n",
+        "latitude": -7.82361111111111,
+        "longitude": 110.390111111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Giwangan 04/02 Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 03\n",
+        "latitude": -7.82538888888889,
+        "longitude": 110.389166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gang Buntu RT.07/ RW.03 Giwangan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 04\n",
+        "latitude": -7.82455555555556,
+        "longitude": 110.388472222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Giwangan 11/04 Umbulharjo",
+        "pemimpin": "Mira Danisari",
+        "no_sk": "-",
+        "tanggal_berdiri": "19 Maret 2015"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 05\n",
+        "latitude": -7.82830555555556,
+        "longitude": 110.391555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ponggalan UH 7/168 A RT 14 RW 05",
+        "pemimpin": "Misnatik",
+        "no_sk": "20/KEP/2015",
+        "tanggal_berdiri": "17 Maret 2016"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 06\n",
+        "latitude": -7.82886111111111,
+        "longitude": 110.391888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ponggalan UH 7/207 RT.16/ RW.06 Giwangan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 07\n",
+        "latitude": -7.82944444444444,
+        "longitude": 110.391638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW. 7 Giwangan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 08\n",
+        "latitude": -7.83361111111111,
+        "longitude": 110.394166666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mrican UH 7/338 RT.22/ RW.08 Giwangan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 09\n",
+        "latitude": -7.83630555555556,
+        "longitude": 110.394527777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mrican UH 7/338 RT.22/ RW.08 Giwangan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 10\n",
+        "latitude": -7.83383333333333,
+        "longitude": 110.391027777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sanggrahan UH VII/455 RT.30/ RW.10",
+        "pemimpin": "Istiardi",
+        "no_sk": "20/KEP/2015 Tanggal 10 Desember 2015",
+        "tanggal_berdiri": "01 Oktober 2013"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 11\n",
+        "latitude": -7.82858333333333,
+        "longitude": 110.389722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Mendungan RT 31 RW 11 Giwangan Umbulharjo",
+        "pemimpin": "Ninik Tri Wedaktati",
+        "no_sk": "20/KEP/2015 tanggal 10 Desember 2015",
+        "tanggal_berdiri": "10 November 2012"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 12\n",
+        "latitude": -7.82963888888889,
+        "longitude": 110.388972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Ngaglik UH 7 RT 34 RW 12 Giwangan Umbulharjo",
+        "pemimpin": "Retno Indah Susanti",
+        "no_sk": "20/KEP/2015 tanggal 10 Desember 2015",
+        "tanggal_berdiri": "12 Mei 2014"
+    },
+    {
+        "name": "Bank Sampah Giwang Bersih 13\n",
+        "latitude": -7.83566666666667,
+        "longitude": 110.388722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 13 Malangan Kelurahan Giwangan Kecamatan Umbulharjo",
+        "pemimpin": "Pujiwiyati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Kantong Sampah \n",
+        "latitude": -7.81052777777778,
+        "longitude": 110.356388888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Nagan lor no 54 RT 01 RW 01 Kadipaten Kidul Kraton",
+        "pemimpin": "Hj Dharyatun",
+        "no_sk": "II/KEP/2016",
+        "tanggal_berdiri": "8/6/2017"
+    },
+    {
+        "name": "Bank Sampah Poncosagotro\n",
+        "latitude": -7.80869444444444,
+        "longitude": 110.35725,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Kadipaten Kidul KP I/355",
+        "pemimpin": "Rita Nur Astuti",
+        "no_sk": "052/KEP/2018",
+        "tanggal_berdiri": "7/21/2016"
+    },
+    {
+        "name": "Bank Sampah Limbah Berkah \n",
+        "latitude": -7.80472222222222,
+        "longitude": 110.356666666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kantor RW 05 Kadipaten, Jl. Kadipaten Kulon Kraton",
+        "pemimpin": "Soegeng Kusworo",
+        "no_sk": "05/KEP/2016",
+        "tanggal_berdiri": "4/17/2016"
+    },
+    {
+        "name": "Bank Sampah Tangan Guyub\n",
+        "latitude": -7.80511111111111,
+        "longitude": 110.358194444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kantor Rw 06 21/06 Kadipaten Kraton",
+        "pemimpin": "Ernawati",
+        "no_sk": "06/KEP/2016",
+        "tanggal_berdiri": "4/15/2015"
+    },
+    {
+        "name": "Bank Sampah Uwuh ku\n",
+        "latitude": -7.806,
+        "longitude": 110.359611111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 08 Kadipaten Kraton",
+        "pemimpin": "Kabul Marsono",
+        "no_sk": "07/KEP/2016",
+        "tanggal_berdiri": "1/10/2015"
+    },
+    {
+        "name": "Bank Sampah Rottersih\n",
+        "latitude": -7.80519444444444,
+        "longitude": 110.362277777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Rotowijayan kp II/46 , RT 37 / 10 Kadipaten Kraton",
+        "pemimpin": "Yanto. AR",
+        "no_sk": "08/KEP/2016",
+        "tanggal_berdiri": "8/10/2015"
+    },
+    {
+        "name": "Bank Sampah My Darlink 11\n",
+        "latitude": -7.805054,
+        "longitude": 110.3623552,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Pracimosono RW 11 RT 38 Kadipaten Kraton",
+        "pemimpin": "-",
+        "no_sk": "06/KEP/2020",
+        "tanggal_berdiri": "9/3/2020"
+    },
+    {
+        "name": "Bank Sampah Gulastera\n",
+        "latitude": -7.80591666666667,
+        "longitude": 110.362555555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jln. Rotowijayan No 8 RT 41 / RW 12 Kadipaten Kraton",
+        "pemimpin": "Ramayanti",
+        "no_sk": "053/KEP/2018",
+        "tanggal_berdiri": "11/16/2014"
+    },
+    {
+        "name": "Bank Sampah Harapan Bersama\n",
+        "latitude": -7.78125,
+        "longitude": 110.372361111111,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 05 Terban Gondokusuman",
+        "pemimpin": "Heriyanto",
+        "no_sk": "-",
+        "tanggal_berdiri": "12/25/2015"
+    },
+    {
+        "name": "Bank Sampah Wolu Manunggal\n",
+        "latitude": -7.77933333333333,
+        "longitude": 110.377055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Balai RW 08 RT 39 RW 08 Terban Gondokusuman",
+        "pemimpin": "Fitri Riyanti",
+        "no_sk": "12/KPTS/TB/XII/2020",
+        "tanggal_berdiri": "12/20/2020"
+    },
+    {
+        "name": "Bank Sampah Ngudimulyo\n",
+        "latitude": -7.78052777777778,
+        "longitude": 110.3785,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sagan Baru no 3 RT 44 RW 09 Sagan Terban Gondokusuman",
+        "pemimpin": "Laras Usadaniwati.",
+        "no_sk": "04/KPTS/ TB/II/2019",
+        "tanggal_berdiri": "3/15/2015"
+    },
+    {
+        "name": "Bank Sampah Damartasik\n",
+        "latitude": -7.78147222222222,
+        "longitude": 110.380055555556,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sagan GK V/1077 RW 10 Terban Gondokusuman",
+        "pemimpin": "Ernawati",
+        "no_sk": "05/KPTS/TB/II/2019",
+        "tanggal_berdiri": "7/27/2015"
+    },
+    {
+        "name": "Bank Sampah Purbatama\n",
+        "latitude": -7.78136111111111,
+        "longitude": 110.376222222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sagan GK V/1168 RT 49 RW 11 Terban Gondokusuman",
+        "pemimpin": "Dwi Hartini",
+        "no_sk": "06/KPTS/TB/II/2019",
+        "tanggal_berdiri": "6/24/2014"
+    },
+    {
+        "name": "Bank Sampah Bunga RW 12 Resonegaran\n",
+        "latitude": -7.78158333333333,
+        "longitude": 110.377722222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Resonegaran GK V/1321 RT 56 RW 12 Terban Gondokusuman",
+        "pemimpin": "Tri Rusharyati SH",
+        "no_sk": "07/KPTS/TB/II/2019",
+        "tanggal_berdiri": "1/1/2016"
+    },
+    {
+        "name": "Bank Sampah Warga Mulya\n",
+        "latitude": -7.81391666666667,
+        "longitude": 110.387916666667,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kalangan UH V/747 Pandeyan Umbulharjo",
+        "pemimpin": "Suharti",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/10/2014"
+    },
+    {
+        "name": "Bank Sampah Chrysant\n",
+        "latitude": -7.81269444444444,
+        "longitude": 110.386888888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 4 Pandeyan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Mlinjo Manten\n",
+        "latitude": -7.81927777777778,
+        "longitude": 110.385583333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 5 Pandeyan Umbulharjo",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Kopen Kajen\n",
+        "latitude": -7.81702777777778,
+        "longitude": 110.389833333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Kenbrokan RT 21/RW 05, Pandeyan, Umbulharjo",
+        "pemimpin": "Iptiyah",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Barokah 26\n",
+        "latitude": -7.81822222222222,
+        "longitude": 110.386777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Sidikan RT 26/06 Pandeyan Umbulharjo",
+        "pemimpin": "Wiwit widayanti",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Srikandi 7\n",
+        "latitude": -7.82030555555556,
+        "longitude": 110.386638888889,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 27 RW 7 Pandeyan Umbulharjo",
+        "pemimpin": "Sudarmi",
+        "no_sk": "-",
+        "tanggal_berdiri": "2/12/2017"
+    },
+    {
+        "name": "Bank Sampah Asri 8\n",
+        "latitude": -7.81852777777778,
+        "longitude": 110.389777777778,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RT 45/RW 08",
+        "pemimpin": "Suryati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Padma Asri\n",
+        "latitude": -7.82391666666667,
+        "longitude": 110.392944444444,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gambiran uh5/348 RT 43/RW 11 Pandeyan Umbulharjo",
+        "pemimpin": "Tentiwati",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Empu Asri \n",
+        "latitude": -7.81294444444444,
+        "longitude": 110.386083333333,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Jl Pandeyan Gg masjid RT 11/RW 12 Pandeyan Umbulharjo",
+        "pemimpin": "Meiranti",
+        "no_sk": null,
+        "tanggal_berdiri": null
+    },
+    {
+        "name": "Bank Sampah Tresno Bantala\n",
+        "latitude": -7.81677777777778,
+        "longitude": 110.388972222222,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "Gambiran UH 5 RW 13 Pandean Yogyakarta",
+        "pemimpin": "Nuriyani Ambarwati",
+        "no_sk": "-",
+        "tanggal_berdiri": "8/8/2012"
+    },
+    {
+        "name": "Bank Sampah Guyup Rukun\n",
+        "latitude": -7.81289784679385,
+        "longitude": 110.357284871165,
+        "kategori_icon": "Bank Sampah Reguler / Pembinaan (Hijau)",
+        "alamat": "RW 1 Suryodiningratan Mantrijeron",
+        "pemimpin": null,
+        "no_sk": null,
+        "tanggal_berdiri": null
+    }
+]

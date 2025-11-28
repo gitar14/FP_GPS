@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Cari Bank Sampah Terdekat — Full Version</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- Routing Machine CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root{
+            --primary: #3498db;
+            --accent: #2ecc71;
+            --danger: #ff6b6b;
+            --glass: rgba(255,255,255,0.82);
+        }
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #e6e9f0, #eef1f5);
+            font-family: 'Inter', sans-serif;
+        }
+        header {
+            text-align:center;
+            padding:28px 16px 6px 16px;
+        }
+        h1 {
+            margin:0;
+            font-size:28px;
+            font-weight:700;
+        }
+        .small { font-size:13px; color:#555; }
+
+        .container {
+            width: 94%;
+            max-width: 1250px;
+            margin: 18px auto 32px;
+        }
+
+        .filter-box {
+            padding: 20px;
+            background: var(--glass);
+            border-radius: 14px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            border: 1px solid rgba(255,255,255,0.55);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+            gap: 14px;
+            align-items: end;
+        }
+
+        label { display:block; font-size:13px; color:#333; margin-bottom:6px; font-weight:600; }
+        select {
+            width:100%;
+            padding:10px 12px;
+            border-radius:10px;
+            border:1px solid #d0d6df;
+            font-size:14px;
+        }
+
+        .btn {
+            padding:11px 14px;
+            border-radius:10px;
+            border: none;
+            font-weight:600;
+            cursor:pointer;
+            color:white;
+            font-size:14px;
+        }
+        .btn-primary { background:var(--primary); }
+        .btn-accent { background:var(--accent); }
+        .btn-danger { background:var(--danger); }
+        .btn-ghost { background:white; color:var(--primary); border:2px solid var(--primary); }
+
+        #map { 
+            width:100%; 
+            height:68vh; 
+            border-radius:14px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12); 
+            margin-top:18px; 
+        }
+
+        #route-info {
+            margin-top:14px;
+            background:white;
+            border-radius:12px;
+            padding:12px 14px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+            display:none;
+        }
+
+        .alt-card {
+            background:#f6f8fb;
+            border-radius:8px;
+            padding:8px 10px;
+            font-size:13px;
+            border:1px solid #e6ecf6;
+        }
+        .alt-card button {
+            margin-top:6px;
+            padding:6px 8px;
+            border-radius:8px;
+            border:none;
+            background:var(--primary);
+            color:white;
+            font-weight:600;
+            cursor:pointer;
+            font-size:13px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🔍 Cari Bank Sampah Terdekat</h1>
+    <div class="small">Kategori • Radius • Rute Alternatif • Rute Terpendek</div>
+</header>
+
+<div class="container">
+
+    <!-- FILTER -->
+    <div class="filter-box">
+        <div>
+            <label>Kategori Bank Sampah</label>
+            <select id="kategori">
+                <option value="all">Semua</option>
+                <option value="Reguler / Pembinaan">Reguler / Pembinaan</option>
+                <option value="Inovatif">Inovatif</option>
+                <option value="Pembina">Pembina</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Radius Pencarian</label>
+            <select id="radius">
+                <option value="1000">1 KM</option>
+                <option value="3000">3 KM</option>
+                <option value="5000">5 KM</option>
+            </select>
+        </div>
+
+        <div>
+            <label>&nbsp;</label>
+            <button class="btn btn-ghost" onclick="getMyLocation()">📍 Lokasi Saya</button>
+        </div>
+
+        <div style="display:flex;gap:10px;">
+            <button class="btn btn-danger" onclick="resetFilter()">⟳ Reset</button>
+            <button class="btn btn-accent" onclick="findNearestAndHighlight()">⭐ Terdekat</button>
+            <button class="btn btn-primary" onclick="applyFilter()">🔎 Cari</button>
+            <button class="btn btn-primary" onclick="buatRute()">🗺️ Rute</button>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+    <!-- ROUTE INFO -->
+    <div id="route-info"></div>
+
+</div>
+
+<!-- JS LIBRARIES -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+<script>
+/* ========== GLOBALS ========== */
+const map = L.map('map').setView([-7.7956, 110.3695], 13);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19
+}).addTo(map);
+
+let dataJSON = [];
+let markers = [];
+let userMarker = null;
+let radiusCircle = null;
+
+let routingControl = null;
+let highlightLine = null;
+let selectedTarget = null;
+
+/* ICON SET */
+const iconColors = {
+    "Reguler / Pembinaan": "green",
+    "Inovatif": "purple",
+    "Pembina": "blue",
+    "default": "gray"
+};
+function createIcon(category){
+    return L.icon({
+        iconUrl:`https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-${iconColors[category]||"gray"}.png`,
+        shadowUrl:`https://cdnjs.cloudflare.com/ajax/libs/leaflet/0.7.7/images/marker-shadow.png`,
+        iconSize:[28,45],
+        iconAnchor:[14,45]
+    });
+}
+
+/* ========== LOAD JSON ========== */
+fetch("bank_sampah.json")
+    .then(r=>r.json())
+    .then(j=>{
+        dataJSON=j;
+        renderMarkers(j);
+    });
+
+/* ========== RENDER MARKERS ========== */
+function renderMarkers(list){
+    markers.forEach(o=>map.removeLayer(o.marker));
+    markers=[];
+
+    list.forEach(item=>{
+        const kategori=normalizeKategori(item.kategori_icon);
+        const marker=L.marker([item.latitude,item.longitude],{
+            icon:createIcon(kategori)
+        })
+        .addTo(map)
+        .bindPopup(`
+            <b>${item.name}</b><br>
+            ${kategori}<br>
+            <button onclick="setTujuan(${item.latitude},${item.longitude})">Pilih Sebagai Tujuan</button>
+        `);
+
+        markers.push({marker,data:item});
+    });
+}
+
+function normalizeKategori(text){
+    if(!text) return "Lainnya";
+    text=text.toLowerCase();
+    if(text.includes("inovatif")) return "Inovatif";
+    if(text.includes("pembina")) return "Pembina";
+    if(text.includes("reguler")) return "Reguler / Pembinaan";
+    return "Lainnya";
+}
+
+/* ========== LOKASI USER ========== */
+function getMyLocation(){
+    navigator.geolocation.getCurrentPosition(pos=>{
+        const lat=pos.coords.latitude, lon=pos.coords.longitude;
+        if(userMarker) map.removeLayer(userMarker);
+        userMarker=L.marker([lat,lon]).addTo(map).bindPopup("Lokasi Anda").openPopup();
+        map.setView([lat,lon],15);
+    });
+}
+
+/* ========== FILTER & RADIUS ========== */
+function applyFilter(){
+    if(!userMarker){alert("Klik Lokasi Saya dulu");return;}
+    const kategori=document.getElementById("kategori").value;
+    const radius=parseInt(document.getElementById("radius").value);
+    const u=userMarker.getLatLng();
+
+    let filtered=dataJSON.filter(d=>{
+        if(kategori!=="all" && normalizeKategori(d.kategori_icon)!==kategori) return false;
+        const dist=haversine(u.lat,u.lng,d.latitude,d.longitude);
+        return dist<=radius;
+    });
+
+    renderMarkers(filtered);
+
+    if(radiusCircle) map.removeLayer(radiusCircle);
+    radiusCircle=L.circle([u.lat,u.lng],{radius:radius,color:"red",fillOpacity:0.07}).addTo(map);
+    map.fitBounds(radiusCircle.getBounds());
+}
+
+function haversine(lat1,lon1,lat2,lon2){
+    const R=6371e3;
+    const toRad=deg=>deg*Math.PI/180;
+    const dLat=toRad(lat2-lat1);
+    const dLon=toRad(lon2-lon1);
+    const a=Math.sin(dLat/2)**2+
+            Math.cos(toRad(lat1))*Math.cos(toRad(lat2))*
+            Math.sin(dLon/2)**2;
+    return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));
+}
+
+/* ========== RESET ========== */
+function resetFilter(){
+    if(radiusCircle) map.removeLayer(radiusCircle);
+    if(routingControl) map.removeControl(routingControl);
+    if(highlightLine) map.removeLayer(highlightLine);
+    radiusCircle=null;
+    highlightLine=null;
+    routingControl=null;
+    selectedTarget=null;
+    renderMarkers(dataJSON);
+    document.getElementById("route-info").style.display="none";
+}
+
+/* ========== PILIH TUJUAN ========== */
+function setTujuan(lat,lon){
+    selectedTarget={lat,lon};
+    alert("Tujuan dipilih! Klik tombol Rute untuk mencari jalur.");
+}
+
+/* ========== RUTE: ALTERNATIF + TERPENDEK ========== */
+function buatRute(){
+    if(!userMarker){alert("Klik Lokasi Saya dulu!");return;}
+    if(!selectedTarget){alert("Pilih tujuan dahulu.");return;}
+
+    const u=userMarker.getLatLng();
+
+    if(routingControl) map.removeControl(routingControl);
+    if(highlightLine) map.removeLayer(highlightLine);
+
+    routingControl=L.Routing.control({
+        waypoints:[
+            L.latLng(u.lat,u.lng),
+            L.latLng(selectedTarget.lat,selectedTarget.lon)
+        ],
+        showAlternatives:true,
+        routeWhileDragging:false,
+        addWaypoints:false,
+        draggableWaypoints:false,
+        lineOptions:{styles:[{color:"#2b86d6",weight:5}]},
+        altLineOptions:{styles:[{color:"#9aa6b2",weight:4,dashArray:"6,6"}]}
+    })
+    .on("routesfound",e=>{
+        const routes=e.routes;
+
+        let shortest=routes[0];
+        routes.forEach(r=>{
+            if(r.summary.totalDistance<shortest.summary.totalDistance){
+                shortest=r;
+            }
+        });
+
+        drawHighlight(shortest);
+        showRouteInfo(routes,shortest);
+
+    })
+    .addTo(map);
+}
+
+function drawHighlight(route){
+    if(highlightLine) map.removeLayer(highlightLine);
+    const coords=route.coordinates.map(c=>[c.lat,c.lng]);
+    highlightLine=L.polyline(coords,{color:"#ff6b00",weight:6}).addTo(map);
+    map.fitBounds(highlightLine.getBounds().pad(0.4));
+}
+
+function showRouteInfo(allRoutes,shortest){
+    const box=document.getElementById("route-info");
+    box.style.display="block";
+
+    let html=
+    `<b>Rute Terpendek</b><br>
+     ${(shortest.summary.totalDistance/1000).toFixed(2)} km — 
+     ${Math.round(shortest.summary.totalTime/60)} menit
+     <hr>`;    
+
+    html+=`<b>Alternatif Rute</b><br>`;
+    allRoutes.forEach((r,i)=>{
+        html+=`
+            <div class="alt-card">
+                <div>${i===0?"Rute Terpendek":"Alternatif "+i}</div>
+                ${(r.summary.totalDistance/1000).toFixed(2)} km — 
+                ${Math.round(r.summary.totalTime/60)} menit<br>
+                <button onclick="highlightAlternative(${i})">Highlight</button>
+            </div>`;
+    });
+
+    box.innerHTML=html;
+}
+
+function highlightAlternative(idx){
+    const routes=routingControl._routes;
+    drawHighlight(routes[idx]);
+}
+
+/* ========== TERDEKAT ========== */
+function findNearestAndHighlight(){
+    if(!userMarker){alert("Klik Lokasi Saya dulu.");return;}
+    const u=userMarker.getLatLng();
+    let nearest=null,min=Infinity;
+
+    dataJSON.forEach(d=>{
+        const dist=haversine(u.lat,u.lng,d.latitude,d.longitude);
+        if(dist<min){min=dist;nearest=d;}
+    });
+
+    renderMarkers([nearest]);
+    map.setView([nearest.latitude,nearest.longitude],15);
+    alert("Terdekat: "+nearest.name+"\nJarak: "+Math.round(min)+" m");
+}
+
+/* ========== GLOBAL ========== */
+window.setTujuan=setTujuan;
+window.applyFilter=applyFilter;
+window.resetFilter=resetFilter;
+window.getMyLocation=getMyLocation;
+window.buatRute=buatRute;
+window.highlightAlternative=highlightAlternative;
+window.findNearestAndHighlight=findNearestAndHighlight;
+</script>
+</body>
+</html>
